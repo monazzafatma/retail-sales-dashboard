@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,ProductID,ProductName,Category,SubCategory,Region,City,SalesChannel,Quantity,UnitPrice,DiscountPct,SalesAmount,CostAmount,ProfitAmount
+ORD00467,2025-01-01,C0009,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Online,1,48.55,0.15,41.27,19.0,22.27
+ORD00127,2025-01-02,C0039,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,In-store,3,35.44,0.1,95.69,48.0,47.69
+ORD00220,2025-01-03,C0156,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Marketplace,1,94.81,0.15,80.59,42.0,38.59
+ORD00522,2025-01-03,C0041,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,1,6.77,0.15,5.75,2.2,3.55
+ORD00524,2025-01-03,C0083,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,1,39.18,0.0,39.18,18.0,21.18
+ORD00605,2025-01-03,C0071,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,In-store,3,186.1,0.1,502.47,276.0,226.47
+ORD00965,2025-01-03,C0094,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,Marketplace,4,48.02,0.1,172.87,76.0,96.87
+ORD00179,2025-01-04,C0163,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,2,54.12,0.0,108.24,48.0,60.24
+ORD00357,2025-01-04,C0113,P007,Notebook Set,Stationery,Paper,West,Mumbai,In-store,3,9.8,0.05,27.93,10.5,17.43
+ORD00509,2025-01-04,C0077,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,2,18.26,0.05,34.69,14.0,20.69
+ORD00887,2025-01-04,C0107,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,2,55.81,0.05,106.04,48.0,58.04
+ORD00140,2025-01-05,C0089,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Marketplace,2,6.13,0.1,11.03,4.4,6.63
+ORD00409,2025-01-05,C0106,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Marketplace,1,67.3,0.0,67.3,28.0,39.3
+ORD00654,2025-01-05,C0020,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,42.06,0.05,39.96,19.0,20.96
+ORD00688,2025-01-05,C0096,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,2,10.46,0.15,17.78,7.0,10.78
+ORD00733,2025-01-06,C0139,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Marketplace,1,30.11,0.05,28.6,13.0,15.6
+ORD00415,2025-01-07,C0108,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,1,190.38,0.15,161.82,92.0,69.82
+ORD00570,2025-01-07,C0052,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,16.97,0.0,16.97,7.0,9.97
+ORD00575,2025-01-07,C0058,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,47.65,0.1,42.88,19.0,23.88
+ORD00904,2025-01-08,C0112,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Marketplace,3,43.17,0.05,123.03,57.0,66.03
+ORD00343,2025-01-09,C0020,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,In-store,1,73.58,0.1,66.22,31.0,35.22
+ORD00726,2025-01-09,C0057,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Online,5,17.42,0.05,82.75,35.0,47.75
+ORD00798,2025-01-10,C0017,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Online,2,73.34,0.05,139.35,62.0,77.35
+ORD00880,2025-01-10,C0004,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Online,1,6.7,0.0,6.7,2.2,4.5
+ORD00143,2025-01-12,C0156,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Marketplace,1,30.31,0.0,30.31,13.0,17.31
+ORD00751,2025-01-12,C0101,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Marketplace,4,38.74,0.1,139.46,72.0,67.46
+ORD00053,2025-01-13,C0072,P011,Yoga Mat,Lifestyle,Fitness,South,Bengaluru,In-store,1,28.93,0.0,28.93,13.0,15.93
+ORD00741,2025-01-13,C0160,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Online,5,35.64,0.1,160.38,80.0,80.38
+ORD00930,2025-01-13,C0040,P007,Notebook Set,Stationery,Paper,East,Kolkata,Online,3,10.71,0.05,30.52,10.5,20.02
+ORD00114,2025-01-14,C0151,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,5,94.83,0.15,403.03,210.0,193.03
+ORD00352,2025-01-14,C0099,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,2,91.39,0.05,173.64,84.0,89.64
+ORD00812,2025-01-15,C0101,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,1,6.03,0.1,5.43,2.2,3.23
+ORD00347,2025-01-16,C0092,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Marketplace,3,29.75,0.0,89.25,39.0,50.25
+ORD00445,2025-01-16,C0119,P007,Notebook Set,Stationery,Paper,East,Kolkata,Online,2,10.07,0.0,20.14,7.0,13.14
+ORD00818,2025-01-16,C0073,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,In-store,1,89.68,0.0,89.68,42.0,47.68
+ORD00339,2025-01-17,C0164,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,1,90.75,0.0,90.75,42.0,48.75
+ORD00572,2025-01-17,C0058,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Marketplace,1,190.59,0.15,162.0,92.0,70.0
+ORD00696,2025-01-17,C0069,P006,Office Chair,Home & Office,Furniture,North,Delhi,In-store,3,193.0,0.0,579.0,276.0,303.0
+ORD00801,2025-01-17,C0116,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,1,37.1,0.05,35.24,16.0,19.24
+ORD00960,2025-01-17,C0012,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,2,29.84,0.05,56.7,26.0,30.7
+ORD00146,2025-01-18,C0084,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,Marketplace,3,60.73,0.05,173.08,84.0,89.08
+ORD00219,2025-01-20,C0115,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,Marketplace,2,32.97,0.1,59.35,32.0,27.35
+ORD00270,2025-01-20,C0156,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Marketplace,3,55.16,0.0,165.48,72.0,93.48
+ORD00643,2025-01-20,C0074,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Marketplace,4,44.27,0.15,150.52,76.0,74.52
+ORD00874,2025-01-21,C0162,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Marketplace,1,9.81,0.0,9.81,3.5,6.31
+ORD00914,2025-01-21,C0144,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Marketplace,1,181.68,0.0,181.68,92.0,89.68
+ORD00969,2025-01-21,C0154,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Marketplace,2,88.33,0.1,158.99,84.0,74.99
+ORD00188,2025-01-22,C0148,P007,Notebook Set,Stationery,Paper,North,Delhi,In-store,2,9.32,0.05,17.71,7.0,10.71
+ORD00199,2025-01-22,C0129,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Online,2,6.3,0.1,11.34,4.4,6.94
+ORD00283,2025-01-22,C0123,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Online,1,34.67,0.05,32.94,16.0,16.94
+ORD00598,2025-01-22,C0079,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Online,2,40.23,0.0,80.46,36.0,44.46
+ORD00855,2025-01-22,C0157,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Marketplace,2,96.56,0.1,173.81,84.0,89.81
+ORD00878,2025-01-22,C0118,P007,Notebook Set,Stationery,Paper,North,Delhi,Marketplace,1,10.24,0.15,8.7,3.5,5.2
+ORD00101,2025-01-24,C0027,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Online,1,42.83,0.1,38.55,18.0,20.55
+ORD00154,2025-01-24,C0138,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Online,5,37.53,0.0,187.65,90.0,97.65
+ORD00256,2025-01-24,C0107,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Marketplace,1,28.6,0.15,24.31,13.0,11.31
+ORD00342,2025-01-24,C0046,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,4,90.9,0.0,363.6,168.0,195.6
+ORD00562,2025-01-25,C0046,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,3,17.94,0.15,45.75,21.0,24.75
+ORD00574,2025-01-25,C0142,P007,Notebook Set,Stationery,Paper,East,Kolkata,Online,1,10.45,0.05,9.93,3.5,6.43
+ORD00203,2025-01-27,C0073,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,1,28.04,0.1,25.24,13.0,12.24
+ORD00286,2025-01-27,C0002,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Marketplace,1,89.59,0.0,89.59,42.0,47.59
+ORD00895,2025-01-27,C0030,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Online,1,16.63,0.15,14.14,7.0,7.14
+ORD00383,2025-01-28,C0144,P006,Office Chair,Home & Office,Furniture,North,Delhi,Marketplace,2,171.21,0.1,308.18,184.0,124.18
+ORD00743,2025-01-28,C0004,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,In-store,4,74.12,0.05,281.66,124.0,157.66
+ORD00830,2025-01-28,C0008,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Online,3,39.09,0.05,111.41,54.0,57.41
+ORD00842,2025-01-28,C0121,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Marketplace,3,179.09,0.15,456.68,276.0,180.68
+ORD00978,2025-01-28,C0155,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Marketplace,2,96.79,0.1,174.22,84.0,90.22
+ORD00457,2025-01-29,C0045,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Online,3,73.32,0.05,208.96,93.0,115.96
+ORD00499,2025-01-29,C0035,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Marketplace,1,18.59,0.1,16.73,7.0,9.73
+ORD00913,2025-01-29,C0120,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,4,16.87,0.05,64.11,28.0,36.11
+ORD00111,2025-01-31,C0113,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,2,57.84,0.05,109.9,48.0,61.9
+ORD00437,2025-01-31,C0106,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Marketplace,1,58.7,0.15,49.9,24.0,25.9
+ORD00544,2025-01-31,C0174,P003,USB-C Hub,Electronics,Accessories,North,Delhi,In-store,1,55.79,0.15,47.42,24.0,23.42
+ORD00705,2025-01-31,C0125,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Online,2,188.38,0.0,376.76,184.0,192.76
+ORD00200,2025-02-01,C0130,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Marketplace,3,6.84,0.0,20.52,6.6,13.92
+ORD00025,2025-02-02,C0002,P006,Office Chair,Home & Office,Furniture,North,Delhi,Online,2,172.22,0.0,344.44,184.0,160.44
+ORD00164,2025-02-02,C0116,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Marketplace,3,6.5,0.0,19.5,6.6,12.9
+ORD00355,2025-02-02,C0093,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,In-store,1,53.23,0.0,53.23,24.0,29.23
+ORD00376,2025-02-02,C0084,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Online,3,65.37,0.05,186.3,84.0,102.3
+ORD00712,2025-02-02,C0142,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,3,28.5,0.1,76.95,39.0,37.95
+ORD00882,2025-02-02,C0017,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Online,2,94.3,0.0,188.6,84.0,104.6
+ORD00225,2025-02-04,C0006,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,In-store,2,19.4,0.15,32.98,14.0,18.98
+ORD00239,2025-02-04,C0155,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Online,1,75.02,0.0,75.02,31.0,44.02
+ORD00417,2025-02-04,C0130,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,In-store,1,42.69,0.1,38.42,18.0,20.42
+ORD00582,2025-02-04,C0090,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Online,1,18.1,0.0,18.1,7.0,11.1
+ORD00714,2025-02-04,C0125,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Online,1,36.99,0.0,36.99,18.0,18.99
+ORD00996,2025-02-04,C0167,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,In-store,2,61.97,0.0,123.94,56.0,67.94
+ORD00042,2025-02-05,C0078,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Marketplace,1,69.3,0.15,58.9,31.0,27.9
+ORD00082,2025-02-05,C0006,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,3,32.15,0.0,96.45,39.0,57.45
+ORD00628,2025-02-05,C0134,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Marketplace,1,65.61,0.0,65.61,31.0,34.61
+ORD00697,2025-02-06,C0098,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Online,1,19.13,0.05,18.17,7.0,11.17
+ORD00834,2025-02-06,C0035,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Online,1,31.84,0.1,28.66,13.0,15.66
+ORD00868,2025-02-07,C0128,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Online,2,93.98,0.0,187.96,84.0,103.96
+ORD00332,2025-02-08,C0018,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,3,29.57,0.0,88.71,39.0,49.71
+ORD00475,2025-02-08,C0008,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,19.39,0.1,17.45,7.0,10.45
+ORD00072,2025-02-09,C0021,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Online,1,43.81,0.15,37.24,19.0,18.24
+ORD00198,2025-02-09,C0149,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,2,30.02,0.1,54.04,26.0,28.04
+ORD00469,2025-02-09,C0172,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Marketplace,5,66.27,0.0,331.35,155.0,176.35
+ORD00719,2025-02-09,C0099,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Online,1,72.51,0.15,61.63,31.0,30.63
+ORD00253,2025-02-10,C0161,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,In-store,2,35.27,0.0,70.54,32.0,38.54
+ORD00218,2025-02-11,C0038,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Online,1,192.4,0.05,182.78,92.0,90.78
+ORD00308,2025-02-11,C0046,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Marketplace,1,31.72,0.0,31.72,13.0,18.72
+ORD00079,2025-02-12,C0067,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,1,29.81,0.0,29.81,13.0,16.81
+ORD00216,2025-02-12,C0024,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,1,55.11,0.1,49.6,24.0,25.6
+ORD00385,2025-02-12,C0071,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Online,3,62.08,0.0,186.24,84.0,102.24
+ORD00625,2025-02-13,C0044,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Online,2,69.67,0.1,125.41,62.0,63.41
+ORD00119,2025-02-15,C0132,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Online,1,193.53,0.1,174.18,92.0,82.18
+ORD00498,2025-02-15,C0133,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,In-store,1,73.62,0.1,66.26,31.0,35.26
+ORD00523,2025-02-15,C0123,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,In-store,1,54.37,0.1,48.93,24.0,24.93
+ORD00704,2025-02-15,C0161,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,2,72.07,0.05,136.93,62.0,74.93
+ORD00150,2025-02-16,C0173,P007,Notebook Set,Stationery,Paper,North,Delhi,Marketplace,1,9.39,0.05,8.92,3.5,5.42
+ORD00180,2025-02-16,C0041,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,1,44.41,0.05,42.19,19.0,23.19
+ORD00542,2025-02-17,C0070,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,1,177.13,0.1,159.42,92.0,67.42
+ORD00934,2025-02-17,C0057,P006,Office Chair,Home & Office,Furniture,North,Delhi,In-store,2,171.21,0.15,291.06,184.0,107.06
+ORD00728,2025-02-18,C0150,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,Online,1,37.68,0.05,35.8,18.0,17.8
+ORD00891,2025-02-18,C0057,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,In-store,3,70.05,0.15,178.63,84.0,94.63
+ORD00006,2025-02-19,C0138,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Online,2,188.83,0.1,339.89,184.0,155.89
+ORD00480,2025-02-19,C0122,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Online,1,38.66,0.0,38.66,18.0,20.66
+ORD00588,2025-02-19,C0172,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,2,56.11,0.0,112.22,48.0,64.22
+ORD00633,2025-02-20,C0073,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Marketplace,1,10.41,0.0,10.41,3.5,6.91
+ORD00715,2025-02-20,C0135,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,2,39.28,0.1,70.7,36.0,34.7
+ORD00964,2025-02-20,C0044,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Marketplace,2,67.23,0.05,127.74,56.0,71.74
+ORD00136,2025-02-21,C0084,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,2,6.91,0.0,13.82,4.4,9.42
+ORD00663,2025-02-21,C0068,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Online,2,173.07,0.15,294.22,184.0,110.22
+ORD00886,2025-02-21,C0021,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,1,28.35,0.1,25.52,13.0,12.52
+ORD00235,2025-02-22,C0110,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,2,87.2,0.15,148.24,84.0,64.24
+ORD00526,2025-02-22,C0077,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,2,9.46,0.0,18.92,7.0,11.92
+ORD00089,2025-02-24,C0112,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,2,10.52,0.0,21.04,7.0,14.04
+ORD00367,2025-02-24,C0143,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Marketplace,1,40.06,0.15,34.05,18.0,16.05
+ORD00636,2025-02-24,C0109,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Marketplace,2,52.82,0.15,89.79,48.0,41.79
+ORD00721,2025-02-24,C0027,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,1,29.79,0.1,26.81,13.0,13.81
+ORD00085,2025-02-25,C0102,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Marketplace,4,65.78,0.1,236.81,112.0,124.81
+ORD00471,2025-02-25,C0043,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,In-store,1,44.55,0.1,40.09,19.0,21.09
+ORD00510,2025-02-25,C0071,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,In-store,1,6.26,0.05,5.95,2.2,3.75
+ORD00788,2025-02-25,C0074,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,In-store,5,64.82,0.15,275.48,140.0,135.48
+ORD00901,2025-02-26,C0076,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Marketplace,1,6.76,0.0,6.76,2.2,4.56
+ORD00968,2025-02-26,C0143,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Marketplace,2,17.59,0.05,33.42,14.0,19.42
+ORD00387,2025-02-27,C0139,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Online,1,65.44,0.05,62.17,28.0,34.17
+ORD00546,2025-02-27,C0004,P007,Notebook Set,Stationery,Paper,East,Kolkata,Marketplace,1,9.61,0.05,9.13,3.5,5.63
+ORD00959,2025-02-27,C0051,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Online,3,93.7,0.0,281.1,126.0,155.1
+ORD00103,2025-02-28,C0039,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,2,91.1,0.0,182.2,84.0,98.2
+ORD00044,2025-03-01,C0088,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Online,1,86.85,0.0,86.85,42.0,44.85
+ORD00956,2025-03-01,C0036,P003,USB-C Hub,Electronics,Accessories,North,Delhi,In-store,2,53.33,0.05,101.33,48.0,53.33
+ORD00297,2025-03-02,C0177,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Online,1,6.68,0.05,6.35,2.2,4.15
+ORD00324,2025-03-02,C0102,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Online,4,46.4,0.0,185.6,76.0,109.6
+ORD00635,2025-03-02,C0105,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,17.14,0.05,16.28,7.0,9.28
+ORD00174,2025-03-04,C0014,P007,Notebook Set,Stationery,Paper,West,Mumbai,In-store,3,10.7,0.1,28.89,10.5,18.39
+ORD00698,2025-03-04,C0009,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Online,1,48.41,0.0,48.41,19.0,29.41
+ORD00977,2025-03-04,C0008,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,Online,2,35.71,0.0,71.42,32.0,39.42
+ORD00131,2025-03-06,C0026,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Marketplace,1,16.84,0.1,15.16,7.0,8.16
+ORD00168,2025-03-06,C0098,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Marketplace,2,35.26,0.05,66.99,32.0,34.99
+ORD00394,2025-03-06,C0174,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,1,46.51,0.0,46.51,19.0,27.51
+ORD00078,2025-03-07,C0170,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Online,1,63.89,0.15,54.31,28.0,26.31
+ORD00260,2025-03-08,C0032,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,In-store,2,174.78,0.1,314.6,184.0,130.6
+ORD00351,2025-03-09,C0105,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,1,90.81,0.15,77.19,42.0,35.19
+ORD00805,2025-03-09,C0030,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Online,2,72.38,0.15,123.05,62.0,61.05
+ORD00606,2025-03-10,C0079,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,3,29.81,0.05,84.96,39.0,45.96
+ORD00623,2025-03-10,C0043,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,In-store,1,30.34,0.0,30.34,13.0,17.34
+ORD00126,2025-03-11,C0130,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,3,95.09,0.05,271.01,126.0,145.01
+ORD00244,2025-03-11,C0175,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,In-store,1,93.06,0.0,93.06,42.0,51.06
+ORD00307,2025-03-11,C0097,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,1,31.87,0.1,28.68,13.0,15.68
+ORD00596,2025-03-11,C0163,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Online,3,47.51,0.05,135.4,57.0,78.4
+ORD00684,2025-03-11,C0112,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,1,45.69,0.15,38.84,19.0,19.84
+ORD00687,2025-03-11,C0123,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,2,165.83,0.1,298.49,184.0,114.49
+ORD00408,2025-03-12,C0136,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Marketplace,2,10.27,0.0,20.54,7.0,13.54
+ORD00835,2025-03-12,C0109,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Marketplace,3,31.88,0.15,81.29,39.0,42.29
+ORD00910,2025-03-12,C0163,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Online,1,47.66,0.1,42.89,19.0,23.89
+ORD00271,2025-03-13,C0077,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Marketplace,1,176.91,0.15,150.37,92.0,58.37
+ORD00345,2025-03-13,C0026,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,In-store,2,48.4,0.0,96.8,38.0,58.8
+ORD00363,2025-03-13,C0097,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Online,1,30.75,0.1,27.68,13.0,14.68
+ORD00391,2025-03-13,C0072,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,3,70.77,0.15,180.46,93.0,87.46
+ORD00446,2025-03-13,C0034,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Online,1,94.04,0.0,94.04,42.0,52.04
+ORD00826,2025-03-13,C0137,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,In-store,3,66.66,0.1,179.98,84.0,95.98
+ORD00370,2025-03-14,C0124,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,1,188.18,0.15,159.95,92.0,67.95
+ORD00940,2025-03-15,C0017,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Marketplace,2,74.11,0.05,140.81,62.0,78.81
+ORD00675,2025-03-16,C0019,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,1,55.98,0.1,50.38,24.0,26.38
+ORD00759,2025-03-16,C0106,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,In-store,3,47.73,0.1,128.87,57.0,71.87
+ORD00067,2025-03-17,C0109,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Online,4,31.72,0.0,126.88,52.0,74.88
+ORD00489,2025-03-17,C0023,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,In-store,1,67.35,0.0,67.35,28.0,39.35
+ORD00932,2025-03-17,C0011,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Online,1,60.96,0.1,54.86,28.0,26.86
+ORD00734,2025-03-18,C0115,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Marketplace,2,170.0,0.1,306.0,184.0,122.0
+ORD00777,2025-03-18,C0079,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,In-store,1,56.86,0.1,51.17,24.0,27.17
+ORD00073,2025-03-19,C0107,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,In-store,2,72.3,0.0,144.6,62.0,82.6
+ORD00196,2025-03-19,C0152,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,2,6.63,0.05,12.6,4.4,8.2
+ORD00333,2025-03-19,C0164,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Marketplace,2,39.18,0.15,66.61,36.0,30.61
+ORD00369,2025-03-19,C0030,P006,Office Chair,Home & Office,Furniture,North,Delhi,Marketplace,2,174.1,0.0,348.2,184.0,164.2
+ORD00435,2025-03-19,C0086,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,Online,1,40.26,0.0,40.26,18.0,22.26
+ORD00083,2025-03-20,C0120,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,2,65.67,0.0,131.34,62.0,69.34
+ORD00050,2025-03-21,C0007,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,5,73.47,0.1,330.62,155.0,175.62
+ORD00156,2025-03-21,C0009,P007,Notebook Set,Stationery,Paper,North,Delhi,Marketplace,3,10.17,0.05,28.98,10.5,18.48
+ORD00420,2025-03-21,C0080,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,1,18.38,0.0,18.38,7.0,11.38
+ORD00954,2025-03-21,C0158,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Marketplace,3,18.84,0.15,48.04,21.0,27.04
+ORD00182,2025-03-22,C0125,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Marketplace,2,62.62,0.1,112.72,56.0,56.72
+ORD00287,2025-03-22,C0083,P007,Notebook Set,Stationery,Paper,East,Kolkata,In-store,2,9.51,0.05,18.07,7.0,11.07
+ORD00427,2025-03-22,C0059,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Marketplace,4,35.96,0.0,143.84,64.0,79.84
+ORD00752,2025-03-22,C0061,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Marketplace,2,39.06,0.05,74.21,36.0,38.21
+ORD00809,2025-03-22,C0027,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Online,1,35.68,0.15,30.33,16.0,14.33
+ORD00902,2025-03-22,C0059,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,4,30.36,0.15,103.22,52.0,51.22
+ORD00202,2025-03-23,C0174,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Marketplace,4,176.75,0.05,671.65,368.0,303.65
+ORD00020,2025-03-24,C0005,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,4,18.27,0.1,65.77,28.0,37.77
+ORD00571,2025-03-24,C0053,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Marketplace,1,32.54,0.05,30.91,16.0,14.91
+ORD00676,2025-03-24,C0155,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Marketplace,1,184.4,0.05,175.18,92.0,83.18
+ORD00909,2025-03-24,C0117,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,In-store,3,46.77,0.0,140.31,57.0,83.31
+ORD00344,2025-03-25,C0085,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,In-store,2,68.62,0.15,116.65,56.0,60.65
+ORD00192,2025-03-28,C0090,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,In-store,2,90.43,0.0,180.86,84.0,96.86
+ORD00990,2025-03-28,C0146,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,1,39.74,0.1,35.77,18.0,17.77
+ORD00515,2025-03-29,C0067,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Marketplace,1,28.06,0.0,28.06,13.0,15.06
+ORD00747,2025-03-29,C0014,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,In-store,1,41.25,0.05,39.19,18.0,21.19
+ORD00811,2025-03-29,C0013,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,2,87.67,0.1,157.81,84.0,73.81
+ORD00201,2025-03-30,C0134,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Marketplace,2,43.13,0.15,73.32,36.0,37.32
+ORD00382,2025-03-30,C0116,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Marketplace,2,16.95,0.05,32.2,14.0,18.2
+ORD00494,2025-03-30,C0010,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,1,35.6,0.1,32.04,16.0,16.04
+ORD00061,2025-03-31,C0078,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,In-store,1,65.49,0.0,65.49,28.0,37.49
+ORD00373,2025-03-31,C0060,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,In-store,1,17.78,0.1,16.0,7.0,9.0
+ORD00795,2025-03-31,C0122,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Online,3,74.72,0.1,201.74,93.0,108.74
+ORD00068,2025-04-01,C0117,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Online,2,45.4,0.0,90.8,38.0,52.8
+ORD00289,2025-04-01,C0010,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,Online,3,37.98,0.05,108.24,54.0,54.24
+ORD00359,2025-04-01,C0148,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,1,10.3,0.1,9.27,3.5,5.77
+ORD00462,2025-04-01,C0029,P006,Office Chair,Home & Office,Furniture,North,Delhi,Marketplace,1,182.48,0.0,182.48,92.0,90.48
+ORD00591,2025-04-02,C0105,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,In-store,1,36.79,0.05,34.95,16.0,18.95
+ORD00613,2025-04-02,C0092,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Online,2,69.85,0.1,125.73,56.0,69.73
+ORD00655,2025-04-02,C0047,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Marketplace,1,6.9,0.05,6.55,2.2,4.35
+ORD00920,2025-04-02,C0128,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Online,1,33.74,0.0,33.74,16.0,17.74
+ORD00138,2025-04-03,C0175,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,1,58.25,0.15,49.51,24.0,25.51
+ORD00521,2025-04-03,C0163,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,1,97.0,0.05,92.15,42.0,50.15
+ORD00545,2025-04-03,C0124,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,In-store,3,66.15,0.0,198.45,84.0,114.45
+ORD00624,2025-04-03,C0170,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,In-store,2,18.17,0.0,36.34,14.0,22.34
+ORD00722,2025-04-03,C0154,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,In-store,2,18.44,0.15,31.35,14.0,17.35
+ORD00836,2025-04-03,C0091,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Online,1,6.82,0.1,6.14,2.2,3.94
+ORD00093,2025-04-04,C0153,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,1,6.24,0.05,5.93,2.2,3.73
+ORD00251,2025-04-04,C0133,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Online,2,58.23,0.0,116.46,48.0,68.46
+ORD00660,2025-04-04,C0014,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,1,18.71,0.0,18.71,7.0,11.71
+ORD00927,2025-04-04,C0148,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,1,51.62,0.05,49.04,24.0,25.04
+ORD00711,2025-04-05,C0083,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,3,41.76,0.0,125.28,54.0,71.28
+ORD00782,2025-04-05,C0171,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,2,50.91,0.0,101.82,48.0,53.82
+ORD00242,2025-04-06,C0067,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Marketplace,1,6.55,0.05,6.22,2.2,4.02
+ORD00837,2025-04-06,C0129,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,1,9.99,0.0,9.99,3.5,6.49
+ORD00129,2025-04-07,C0012,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,2,43.07,0.1,77.53,38.0,39.53
+ORD00057,2025-04-08,C0176,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Marketplace,2,32.2,0.15,54.74,32.0,22.74
+ORD00477,2025-04-08,C0170,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,2,10.36,0.05,19.68,7.0,12.68
+ORD00525,2025-04-08,C0080,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,2,38.38,0.05,72.92,36.0,36.92
+ORD00560,2025-04-08,C0032,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,In-store,1,44.37,0.15,37.71,19.0,18.71
+ORD00280,2025-04-09,C0074,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Marketplace,2,66.91,0.05,127.13,62.0,65.13
+ORD00292,2025-04-09,C0048,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,1,89.4,0.05,84.93,42.0,42.93
+ORD00720,2025-04-09,C0143,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,In-store,2,19.28,0.15,32.78,14.0,18.78
+ORD00764,2025-04-09,C0106,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Online,1,75.24,0.05,71.48,31.0,40.48
+ORD00808,2025-04-09,C0070,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,2,36.52,0.0,73.04,32.0,41.04
+ORD00860,2025-04-09,C0169,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,2,37.15,0.15,63.15,36.0,27.15
+ORD00876,2025-04-09,C0165,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,In-store,1,39.28,0.15,33.39,18.0,15.39
+ORD00577,2025-04-10,C0045,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,Marketplace,1,36.01,0.0,36.01,16.0,20.01
+ORD00649,2025-04-10,C0130,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Online,2,6.24,0.1,11.23,4.4,6.83
+ORD00936,2025-04-10,C0171,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,2,6.5,0.0,13.0,4.4,8.6
+ORD00608,2025-04-11,C0162,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Online,2,37.19,0.15,63.22,32.0,31.22
+ORD00935,2025-04-11,C0132,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,2,39.64,0.0,79.28,36.0,43.28
+ORD00086,2025-04-12,C0179,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,In-store,2,91.82,0.0,183.64,84.0,99.64
+ORD00448,2025-04-12,C0032,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Online,3,28.03,0.05,79.89,39.0,40.89
+ORD00738,2025-04-12,C0135,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Online,2,6.17,0.15,10.49,4.4,6.09
+ORD00974,2025-04-12,C0060,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,In-store,2,194.12,0.0,388.24,184.0,204.24
+ORD00962,2025-04-13,C0149,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,In-store,1,51.87,0.05,49.28,24.0,25.28
+ORD00230,2025-04-14,C0132,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,In-store,4,38.81,0.05,147.48,72.0,75.48
+ORD00284,2025-04-14,C0028,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,4,18.55,0.0,74.2,28.0,46.2
+ORD00402,2025-04-14,C0024,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Marketplace,4,43.56,0.05,165.53,76.0,89.53
+ORD00757,2025-04-14,C0111,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,2,58.5,0.0,117.0,48.0,69.0
+ORD00793,2025-04-14,C0130,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,41.88,0.05,39.79,19.0,20.79
+ORD00277,2025-04-15,C0036,P007,Notebook Set,Stationery,Paper,Central,Bhopal,Marketplace,3,10.66,0.0,31.98,10.5,21.48
+ORD00745,2025-04-15,C0037,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Marketplace,3,18.13,0.15,46.23,21.0,25.23
+ORD00915,2025-04-15,C0149,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Marketplace,1,51.59,0.1,46.43,24.0,22.43
+ORD00921,2025-04-15,C0034,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,19.34,0.15,16.44,7.0,9.44
+ORD00413,2025-04-16,C0166,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,2,18.7,0.05,35.53,14.0,21.53
+ORD00278,2025-04-17,C0081,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Online,5,17.93,0.1,80.69,35.0,45.69
+ORD00281,2025-04-17,C0074,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Online,1,43.9,0.05,41.7,19.0,22.7
+ORD00062,2025-04-18,C0114,P007,Notebook Set,Stationery,Paper,Central,Bhopal,Marketplace,2,9.71,0.1,17.48,7.0,10.48
+ORD00916,2025-04-18,C0175,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,1,47.85,0.15,40.67,19.0,21.67
+ORD00107,2025-04-19,C0041,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Online,1,33.16,0.0,33.16,16.0,17.16
+ORD00399,2025-04-19,C0148,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Online,1,6.27,0.15,5.33,2.2,3.13
+ORD00488,2025-04-19,C0052,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,1,65.27,0.1,58.74,31.0,27.74
+ORD00063,2025-04-20,C0169,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Online,3,19.31,0.0,57.93,21.0,36.93
+ORD00583,2025-04-20,C0136,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,1,29.0,0.15,24.65,13.0,11.65
+ORD00589,2025-04-20,C0166,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Online,3,28.58,0.1,77.17,39.0,38.17
+ORD00967,2025-04-20,C0032,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,In-store,1,18.74,0.05,17.8,7.0,10.8
+ORD00802,2025-04-21,C0052,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Online,1,17.63,0.0,17.63,7.0,10.63
+ORD00300,2025-04-22,C0136,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Marketplace,3,65.31,0.1,176.34,93.0,83.34
+ORD00314,2025-04-22,C0082,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Marketplace,2,38.64,0.15,65.69,36.0,29.69
+ORD00323,2025-04-22,C0055,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,3,6.32,0.0,18.96,6.6,12.36
+ORD00508,2025-04-22,C0150,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Online,2,6.83,0.1,12.29,4.4,7.89
+ORD00695,2025-04-22,C0119,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Marketplace,1,188.61,0.05,179.18,92.0,87.18
+ORD00614,2025-04-23,C0172,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,1,6.35,0.0,6.35,2.2,4.15
+ORD00898,2025-04-23,C0038,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,2,83.57,0.1,150.43,84.0,66.43
+ORD00096,2025-04-24,C0142,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Marketplace,1,10.12,0.1,9.11,3.5,5.61
+ORD00165,2025-04-24,C0078,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,In-store,2,69.24,0.15,117.71,56.0,61.71
+ORD00514,2025-04-24,C0130,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,In-store,2,29.87,0.05,56.75,26.0,30.75
+ORD00600,2025-04-24,C0014,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,Marketplace,1,61.68,0.15,52.43,28.0,24.43
+ORD00905,2025-04-24,C0012,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Online,4,69.13,0.1,248.87,112.0,136.87
+ORD00176,2025-04-25,C0147,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,3,88.08,0.05,251.03,126.0,125.03
+ORD00430,2025-04-25,C0020,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Marketplace,1,186.33,0.05,177.01,92.0,85.01
+ORD00529,2025-04-25,C0044,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Online,1,41.55,0.15,35.32,19.0,16.32
+ORD00556,2025-04-25,C0169,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,2,6.61,0.1,11.9,4.4,7.5
+ORD00065,2025-04-26,C0157,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,1,67.13,0.1,60.42,31.0,29.42
+ORD00319,2025-04-26,C0106,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,In-store,3,37.31,0.15,95.14,48.0,47.14
+ORD00505,2025-04-26,C0175,P011,Yoga Mat,Lifestyle,Fitness,South,Bengaluru,Online,1,29.56,0.0,29.56,13.0,16.56
+ORD00754,2025-04-26,C0098,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Marketplace,4,56.37,0.0,225.48,96.0,129.48
+ORD00995,2025-04-26,C0087,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,In-store,2,65.8,0.15,111.86,56.0,55.86
+ORD00407,2025-04-28,C0095,P007,Notebook Set,Stationery,Paper,North,Delhi,In-store,3,9.35,0.05,26.65,10.5,16.15
+ORD00621,2025-04-28,C0123,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,2,9.96,0.1,17.93,7.0,10.93
+ORD00657,2025-04-28,C0031,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,3,68.38,0.0,205.14,93.0,112.14
+ORD00897,2025-04-28,C0052,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,1,86.2,0.1,77.58,42.0,35.58
+ORD00098,2025-04-29,C0050,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,1,93.49,0.0,93.49,42.0,51.49
+ORD00346,2025-04-29,C0102,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,2,91.63,0.15,155.77,84.0,71.77
+ORD00539,2025-04-29,C0011,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,1,6.02,0.0,6.02,2.2,3.82
+ORD00923,2025-04-29,C0125,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,1,17.54,0.05,16.66,7.0,9.66
+ORD00152,2025-04-30,C0157,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,2,6.95,0.05,13.21,4.4,8.81
+ORD00729,2025-04-30,C0020,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Marketplace,1,34.43,0.0,34.43,16.0,18.43
+ORD00849,2025-05-01,C0022,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,3,6.87,0.05,19.58,6.6,12.98
+ORD00896,2025-05-01,C0174,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,In-store,2,43.74,0.0,87.48,38.0,49.48
+ORD00027,2025-05-02,C0148,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,1,32.93,0.15,27.99,16.0,11.99
+ORD00247,2025-05-02,C0142,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,1,6.57,0.1,5.91,2.2,3.71
+ORD00458,2025-05-02,C0008,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,Marketplace,3,67.05,0.15,170.98,84.0,86.98
+ORD00780,2025-05-02,C0021,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Marketplace,2,69.47,0.1,125.05,62.0,63.05
+ORD00380,2025-05-03,C0100,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,In-store,1,36.07,0.15,30.66,16.0,14.66
+ORD00414,2025-05-03,C0019,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Marketplace,1,6.49,0.15,5.52,2.2,3.32
+ORD00889,2025-05-03,C0157,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Online,2,55.84,0.1,100.51,48.0,52.51
+ORD00028,2025-05-05,C0091,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,In-store,1,6.07,0.1,5.46,2.2,3.26
+ORD00092,2025-05-05,C0127,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,In-store,2,6.36,0.0,12.72,4.4,8.32
+ORD00703,2025-05-05,C0040,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,2,41.21,0.15,70.06,36.0,34.06
+ORD00739,2025-05-05,C0023,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,3,87.45,0.15,223.0,126.0,97.0
+ORD00821,2025-05-05,C0054,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Marketplace,5,17.66,0.05,83.88,35.0,48.88
+ORD00014,2025-05-07,C0150,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,2,46.77,0.1,84.19,38.0,46.19
+ORD00071,2025-05-07,C0071,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,3,30.09,0.0,90.27,39.0,51.27
+ORD00349,2025-05-07,C0100,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,In-store,1,42.5,0.0,42.5,19.0,23.5
+ORD00356,2025-05-07,C0035,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,In-store,2,42.8,0.0,85.6,38.0,47.6
+ORD00262,2025-05-08,C0041,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,In-store,4,56.94,0.0,227.76,96.0,131.76
+ORD00412,2025-05-08,C0169,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,In-store,2,18.3,0.0,36.6,14.0,22.6
+ORD00017,2025-05-09,C0069,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,Marketplace,2,16.88,0.15,28.7,14.0,14.7
+ORD00162,2025-05-09,C0092,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Online,2,50.82,0.0,101.64,48.0,53.64
+ORD00774,2025-05-09,C0116,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Marketplace,2,169.15,0.0,338.3,184.0,154.3
+ORD00081,2025-05-10,C0058,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Marketplace,1,90.56,0.05,86.03,42.0,44.03
+ORD00701,2025-05-10,C0029,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Online,1,6.89,0.0,6.89,2.2,4.69
+ORD00779,2025-05-10,C0156,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,In-store,2,39.98,0.0,79.96,36.0,43.96
+ORD00863,2025-05-10,C0071,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,2,32.61,0.1,58.7,32.0,26.7
+ORD00305,2025-05-11,C0180,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Online,2,37.08,0.05,70.45,36.0,34.45
+ORD00725,2025-05-11,C0073,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Marketplace,1,177.03,0.0,177.03,92.0,85.03
+ORD00084,2025-05-12,C0042,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,In-store,2,193.34,0.0,386.68,184.0,202.68
+ORD00424,2025-05-13,C0031,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,1,57.46,0.05,54.59,24.0,30.59
+ORD00055,2025-05-14,C0153,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,In-store,5,52.93,0.0,264.65,120.0,144.65
+ORD00690,2025-05-15,C0178,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Marketplace,2,90.23,0.15,153.39,84.0,69.39
+ORD00023,2025-05-16,C0177,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,1,17.16,0.15,14.59,7.0,7.59
+ORD00133,2025-05-16,C0173,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Marketplace,2,184.31,0.05,350.19,184.0,166.19
+ORD00266,2025-05-16,C0014,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,3,44.02,0.1,118.85,57.0,61.85
+ORD00274,2025-05-16,C0123,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,2,31.05,0.15,52.78,26.0,26.78
+ORD00852,2025-05-16,C0122,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Marketplace,1,88.53,0.05,84.1,42.0,42.1
+ORD00664,2025-05-18,C0054,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,In-store,1,6.16,0.1,5.54,2.2,3.34
+ORD00694,2025-05-18,C0004,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,In-store,2,52.64,0.0,105.28,48.0,57.28
+ORD00900,2025-05-19,C0072,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Online,1,72.14,0.0,72.14,31.0,41.14
+ORD00912,2025-05-19,C0159,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,2,47.11,0.0,94.22,38.0,56.22
+ORD00148,2025-05-20,C0087,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,4,58.9,0.05,223.82,96.0,127.82
+ORD00691,2025-05-20,C0047,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Online,3,34.5,0.0,103.5,48.0,55.5
+ORD00856,2025-05-20,C0101,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,1,168.42,0.15,143.16,92.0,51.16
+ORD00237,2025-05-21,C0132,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,1,30.65,0.05,29.12,13.0,16.12
+ORD00094,2025-05-22,C0105,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,2,17.1,0.0,34.2,14.0,20.2
+ORD00753,2025-05-22,C0143,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,In-store,3,42.49,0.0,127.47,54.0,73.47
+ORD00917,2025-05-22,C0135,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,1,39.69,0.15,33.74,18.0,15.74
+ORD00031,2025-05-23,C0026,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,3,6.05,0.15,15.43,6.6,8.83
+ORD00268,2025-05-24,C0096,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,In-store,1,69.93,0.1,62.94,28.0,34.94
+ORD00799,2025-05-24,C0147,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Marketplace,5,40.8,0.0,204.0,90.0,114.0
+ORD00535,2025-05-25,C0134,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Online,2,91.56,0.05,173.96,84.0,89.96
+ORD00064,2025-05-26,C0173,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,In-store,1,18.91,0.0,18.91,7.0,11.91
+ORD00184,2025-05-26,C0057,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,In-store,2,30.79,0.0,61.58,26.0,35.58
+ORD00504,2025-05-26,C0057,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,Marketplace,1,42.25,0.0,42.25,18.0,24.25
+ORD00682,2025-05-26,C0009,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,1,6.84,0.0,6.84,2.2,4.64
+ORD00645,2025-05-27,C0158,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Online,3,70.11,0.0,210.33,93.0,117.33
+ORD00939,2025-05-28,C0154,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Online,2,54.24,0.15,92.21,48.0,44.21
+ORD00611,2025-05-29,C0129,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Online,2,51.39,0.05,97.64,48.0,49.64
+ORD00692,2025-05-29,C0126,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,2,86.71,0.15,147.41,84.0,63.41
+ORD00353,2025-05-30,C0063,P007,Notebook Set,Stationery,Paper,East,Kolkata,Marketplace,3,10.35,0.15,26.39,10.5,15.89
+ORD00362,2025-05-30,C0173,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,In-store,3,47.12,0.1,127.22,57.0,70.22
+ORD00558,2025-05-30,C0127,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,1,16.86,0.0,16.86,7.0,9.86
+ORD00749,2025-05-30,C0081,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,1,29.42,0.0,29.42,13.0,16.42
+ORD00137,2025-05-31,C0145,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Marketplace,1,172.62,0.1,155.36,92.0,63.36
+ORD00565,2025-05-31,C0077,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,1,6.6,0.15,5.61,2.2,3.41
+ORD00060,2025-06-01,C0174,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Marketplace,1,18.46,0.1,16.61,7.0,9.61
+ORD00100,2025-06-01,C0033,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,In-store,1,64.55,0.15,54.87,31.0,23.87
+ORD00290,2025-06-02,C0117,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Marketplace,1,70.01,0.05,66.51,28.0,38.51
+ORD00478,2025-06-02,C0040,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Online,1,70.79,0.1,63.71,31.0,32.71
+ORD00597,2025-06-02,C0037,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Online,4,27.64,0.15,93.98,52.0,41.98
+ORD00141,2025-06-03,C0051,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,2,29.78,0.05,56.58,26.0,30.58
+ORD00316,2025-06-03,C0161,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Marketplace,2,35.5,0.0,71.0,32.0,39.0
+ORD00497,2025-06-03,C0155,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Marketplace,3,43.7,0.1,117.99,57.0,60.99
+ORD00464,2025-06-04,C0164,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,In-store,5,186.68,0.1,840.06,460.0,380.06
+ORD00952,2025-06-04,C0004,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,1,35.44,0.0,35.44,16.0,19.44
+ORD00961,2025-06-04,C0053,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,3,31.34,0.15,79.92,39.0,40.92
+ORD00252,2025-06-05,C0133,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,In-store,1,56.83,0.05,53.99,24.0,29.99
+ORD00555,2025-06-05,C0094,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,1,18.48,0.05,17.56,7.0,10.56
+ORD00983,2025-06-05,C0125,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Online,2,42.36,0.1,76.25,38.0,38.25
+ORD00106,2025-06-06,C0054,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Marketplace,1,69.77,0.0,69.77,28.0,41.77
+ORD00925,2025-06-06,C0013,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,1,53.86,0.05,51.17,24.0,27.17
+ORD00481,2025-06-07,C0165,P007,Notebook Set,Stationery,Paper,East,Kolkata,Marketplace,2,10.25,0.0,20.5,7.0,13.5
+ORD00938,2025-06-07,C0107,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,In-store,1,6.73,0.1,6.06,2.2,3.86
+ORD00460,2025-06-08,C0057,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Online,1,51.08,0.15,43.42,24.0,19.42
+ORD00816,2025-06-08,C0158,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,2,32.14,0.0,64.28,26.0,38.28
+ORD00024,2025-06-09,C0064,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,1,10.02,0.0,10.02,3.5,6.52
+ORD00181,2025-06-09,C0014,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Online,3,45.48,0.0,136.44,57.0,79.44
+ORD00700,2025-06-09,C0134,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Online,2,166.81,0.15,283.58,184.0,99.58
+ORD00806,2025-06-09,C0027,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,3,38.92,0.0,116.76,54.0,62.76
+ORD00814,2025-06-09,C0021,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,In-store,2,184.91,0.15,314.35,184.0,130.35
+ORD00970,2025-06-09,C0049,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Online,1,29.55,0.1,26.6,13.0,13.6
+ORD00036,2025-06-10,C0041,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,2,40.01,0.15,68.02,36.0,32.02
+ORD00012,2025-06-11,C0081,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,1,10.65,0.15,9.05,3.5,5.55
+ORD00669,2025-06-11,C0102,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Online,1,6.86,0.0,6.86,2.2,4.66
+ORD00727,2025-06-11,C0147,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Online,4,40.06,0.15,136.2,72.0,64.2
+ORD00706,2025-06-12,C0006,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,3,17.81,0.0,53.43,21.0,32.43
+ORD00474,2025-06-13,C0042,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Marketplace,1,33.14,0.1,29.83,16.0,13.83
+ORD00949,2025-06-13,C0108,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,1,6.03,0.05,5.73,2.2,3.53
+ORD00551,2025-06-14,C0141,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Marketplace,5,64.95,0.0,324.75,155.0,169.75
+ORD00693,2025-06-14,C0027,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,In-store,1,40.21,0.0,40.21,18.0,22.21
+ORD00884,2025-06-14,C0071,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Online,2,68.15,0.0,136.3,62.0,74.3
+ORD00295,2025-06-15,C0085,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,In-store,1,67.03,0.05,63.68,31.0,32.68
+ORD00580,2025-06-15,C0126,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Marketplace,3,66.29,0.05,188.93,84.0,104.93
+ORD00616,2025-06-15,C0149,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Marketplace,2,86.73,0.05,164.79,84.0,80.79
+ORD00794,2025-06-15,C0158,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,2,38.97,0.15,66.25,36.0,30.25
+ORD00360,2025-06-16,C0145,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,3,9.82,0.0,29.46,10.5,18.96
+ORD00730,2025-06-16,C0025,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,2,6.9,0.15,11.73,4.4,7.33
+ORD00080,2025-06-17,C0072,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,In-store,1,72.92,0.1,65.63,31.0,34.63
+ORD00186,2025-06-17,C0098,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Marketplace,2,88.99,0.0,177.98,84.0,93.98
+ORD00397,2025-06-17,C0118,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Marketplace,3,68.6,0.0,205.8,84.0,121.8
+ORD00979,2025-06-17,C0170,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Marketplace,2,51.44,0.0,102.88,48.0,54.88
+ORD00161,2025-06-18,C0034,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,1,58.14,0.0,58.14,24.0,34.14
+ORD00756,2025-06-18,C0139,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Marketplace,1,6.65,0.15,5.65,2.2,3.45
+ORD00870,2025-06-18,C0123,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,1,10.32,0.1,9.29,3.5,5.79
+ORD00074,2025-06-19,C0100,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,1,17.15,0.1,15.43,7.0,8.43
+ORD00495,2025-06-19,C0096,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Online,1,44.81,0.05,42.57,19.0,23.57
+ORD00517,2025-06-19,C0121,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Online,2,178.95,0.0,357.9,184.0,173.9
+ORD00843,2025-06-19,C0043,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,5,10.47,0.05,49.73,17.5,32.23
+ORD00051,2025-06-20,C0098,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Online,1,10.45,0.0,10.45,3.5,6.95
+ORD00425,2025-06-21,C0161,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,2,9.61,0.15,16.34,7.0,9.34
+ORD00470,2025-06-21,C0090,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,In-store,1,6.23,0.0,6.23,2.2,4.03
+ORD00671,2025-06-21,C0089,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,1,35.31,0.05,33.54,16.0,17.54
+ORD00272,2025-06-22,C0122,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,2,18.59,0.05,35.32,14.0,21.32
+ORD00293,2025-06-22,C0164,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,In-store,2,33.27,0.15,56.56,32.0,24.56
+ORD00496,2025-06-22,C0059,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,1,34.94,0.0,34.94,16.0,18.94
+ORD00736,2025-06-22,C0068,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,2,83.5,0.1,150.3,84.0,66.3
+ORD00030,2025-06-23,C0109,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,1,90.51,0.0,90.51,42.0,48.51
+ORD00233,2025-06-23,C0069,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Online,2,53.82,0.15,91.49,48.0,43.49
+ORD00005,2025-06-24,C0024,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,In-store,1,36.47,0.0,36.47,16.0,20.47
+ORD00018,2025-06-24,C0129,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,1,89.32,0.05,84.85,42.0,42.85
+ORD00873,2025-06-24,C0046,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Marketplace,3,86.97,0.0,260.91,126.0,134.91
+ORD00520,2025-06-25,C0081,P007,Notebook Set,Stationery,Paper,Central,Bhopal,Marketplace,4,10.77,0.0,43.08,14.0,29.08
+ORD00981,2025-06-25,C0031,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,In-store,1,18.75,0.1,16.88,7.0,9.88
+ORD00056,2025-06-26,C0099,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,48.48,0.0,48.48,19.0,29.48
+ORD00097,2025-06-26,C0079,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,1,10.31,0.05,9.79,3.5,6.29
+ORD00227,2025-06-26,C0035,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Online,3,72.62,0.05,206.97,93.0,113.97
+ORD00493,2025-06-26,C0122,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,1,9.97,0.15,8.47,3.5,4.97
+ORD00567,2025-06-26,C0129,P011,Yoga Mat,Lifestyle,Fitness,South,Bengaluru,Marketplace,5,30.71,0.0,153.55,65.0,88.55
+ORD00599,2025-06-26,C0042,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Online,4,73.93,0.0,295.72,124.0,171.72
+ORD00639,2025-06-26,C0059,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,In-store,3,47.55,0.0,142.65,57.0,85.65
+ORD00929,2025-06-26,C0078,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,1,59.17,0.15,50.29,24.0,26.29
+ORD00311,2025-06-27,C0009,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Marketplace,1,58.29,0.0,58.29,24.0,34.29
+ORD00922,2025-06-27,C0017,P007,Notebook Set,Stationery,Paper,East,Kolkata,Online,3,9.23,0.0,27.69,10.5,17.19
+ORD00117,2025-06-28,C0085,P007,Notebook Set,Stationery,Paper,West,Mumbai,In-store,1,9.36,0.0,9.36,3.5,5.86
+ORD00732,2025-06-28,C0168,P007,Notebook Set,Stationery,Paper,East,Kolkata,Marketplace,4,9.38,0.0,37.52,14.0,23.52
+ORD00987,2025-06-28,C0098,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Online,1,47.81,0.05,45.42,19.0,26.42
+ORD00197,2025-06-30,C0095,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,17.85,0.0,17.85,7.0,10.85
+ORD00224,2025-06-30,C0135,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,In-store,1,71.83,0.0,71.83,31.0,40.83
+ORD00228,2025-06-30,C0179,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,In-store,3,17.05,0.1,46.04,21.0,25.04
+ORD00723,2025-06-30,C0106,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Marketplace,5,174.94,0.05,830.97,460.0,370.97
+ORD00926,2025-06-30,C0138,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,4,35.65,0.0,142.6,64.0,78.6
+ORD00963,2025-06-30,C0146,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Online,3,55.98,0.15,142.75,72.0,70.75
+ORD00683,2025-07-02,C0141,P006,Office Chair,Home & Office,Furniture,East,Kolkata,In-store,2,190.67,0.05,362.27,184.0,178.27
+ORD00950,2025-07-02,C0132,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Online,1,40.88,0.0,40.88,18.0,22.88
+ORD00049,2025-07-03,C0105,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,2,68.35,0.15,116.19,62.0,54.19
+ORD00456,2025-07-03,C0069,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Marketplace,5,60.83,0.0,304.15,140.0,164.15
+ORD00528,2025-07-03,C0005,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,4,74.67,0.1,268.81,124.0,144.81
+ORD00536,2025-07-03,C0054,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Marketplace,1,41.67,0.1,37.5,19.0,18.5
+ORD00594,2025-07-03,C0023,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,18.53,0.15,15.75,7.0,8.75
+ORD00875,2025-07-03,C0036,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,4,6.43,0.0,25.72,8.8,16.92
+ORD00908,2025-07-03,C0172,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,In-store,2,32.7,0.1,58.86,32.0,26.86
+ORD00326,2025-07-04,C0082,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Online,2,18.86,0.1,33.95,14.0,19.95
+ORD00350,2025-07-04,C0070,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Online,1,87.23,0.05,82.87,42.0,40.87
+ORD00365,2025-07-04,C0064,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,2,47.97,0.0,95.94,38.0,57.94
+ORD00403,2025-07-04,C0014,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,In-store,1,37.25,0.0,37.25,16.0,21.25
+ORD00479,2025-07-04,C0123,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,Online,1,42.06,0.15,35.75,18.0,17.75
+ORD00540,2025-07-04,C0003,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Online,1,28.15,0.0,28.15,13.0,15.15
+ORD00833,2025-07-04,C0035,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Online,1,10.59,0.0,10.59,3.5,7.09
+ORD00015,2025-07-05,C0029,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,2,65.41,0.0,130.82,62.0,68.82
+ORD00021,2025-07-05,C0022,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Marketplace,1,37.11,0.0,37.11,16.0,21.11
+ORD00301,2025-07-05,C0052,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Marketplace,1,94.72,0.15,80.51,42.0,38.51
+ORD00775,2025-07-05,C0157,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Online,2,93.26,0.15,158.54,84.0,74.54
+ORD00947,2025-07-05,C0178,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Online,2,68.82,0.1,123.88,56.0,67.88
+ORD00463,2025-07-06,C0026,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,2,92.32,0.15,156.94,84.0,72.94
+ORD00817,2025-07-06,C0117,P007,Notebook Set,Stationery,Paper,South,Bengaluru,In-store,2,10.25,0.05,19.47,7.0,12.47
+ORD00241,2025-07-07,C0007,P007,Notebook Set,Stationery,Paper,West,Mumbai,Marketplace,2,9.59,0.0,19.18,7.0,12.18
+ORD00530,2025-07-07,C0160,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,Online,1,46.0,0.15,39.1,19.0,20.1
+ORD00637,2025-07-07,C0106,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,Marketplace,5,63.92,0.0,319.6,140.0,179.6
+ORD00158,2025-07-08,C0117,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Online,1,17.34,0.0,17.34,7.0,10.34
+ORD00273,2025-07-08,C0153,P006,Office Chair,Home & Office,Furniture,North,Delhi,In-store,5,182.4,0.0,912.0,460.0,452.0
+ORD00839,2025-07-08,C0135,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,In-store,2,92.73,0.0,185.46,84.0,101.46
+ORD00919,2025-07-08,C0021,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,In-store,1,31.83,0.0,31.83,13.0,18.83
+ORD00048,2025-07-09,C0094,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Online,1,61.12,0.05,58.06,28.0,30.06
+ORD00157,2025-07-09,C0026,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Marketplace,1,67.03,0.05,63.68,31.0,32.68
+ORD00327,2025-07-09,C0005,P006,Office Chair,Home & Office,Furniture,East,Kolkata,In-store,1,190.48,0.0,190.48,92.0,98.48
+ORD00173,2025-07-10,C0085,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,1,59.01,0.15,50.16,24.0,26.16
+ORD00431,2025-07-10,C0133,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Online,2,83.55,0.0,167.1,84.0,83.1
+ORD00438,2025-07-10,C0020,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Marketplace,2,6.5,0.1,11.7,4.4,7.3
+ORD00659,2025-07-10,C0071,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,In-store,2,70.04,0.15,119.07,56.0,63.07
+ORD00948,2025-07-11,C0015,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,1,17.3,0.15,14.71,7.0,7.71
+ORD00206,2025-07-12,C0024,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Marketplace,3,30.81,0.15,78.57,39.0,39.57
+ORD00210,2025-07-12,C0043,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Marketplace,1,56.69,0.15,48.19,24.0,24.19
+ORD00348,2025-07-12,C0159,P007,Notebook Set,Stationery,Paper,South,Bengaluru,In-store,2,10.25,0.0,20.5,7.0,13.5
+ORD00618,2025-07-12,C0125,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,In-store,1,73.54,0.05,69.86,31.0,38.86
+ORD00941,2025-07-12,C0045,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Marketplace,1,95.96,0.1,86.36,42.0,44.36
+ORD00007,2025-07-13,C0148,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Online,1,91.84,0.05,87.25,42.0,45.25
+ORD00552,2025-07-13,C0115,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Online,1,9.9,0.15,8.42,3.5,4.92
+ORD00707,2025-07-13,C0144,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,In-store,1,166.73,0.1,150.06,92.0,58.06
+ORD00776,2025-07-13,C0145,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,1,17.04,0.05,16.19,7.0,9.19
+ORD00009,2025-07-14,C0091,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,Online,2,34.23,0.05,65.04,32.0,33.04
+ORD00011,2025-07-14,C0059,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Online,1,34.01,0.0,34.01,16.0,18.01
+ORD00134,2025-07-14,C0061,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Marketplace,3,166.62,0.0,499.86,276.0,223.86
+ORD00329,2025-07-14,C0066,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,In-store,2,66.6,0.05,126.54,56.0,70.54
+ORD00532,2025-07-14,C0178,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Marketplace,1,92.9,0.0,92.9,42.0,50.9
+ORD00767,2025-07-14,C0153,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,48.15,0.15,40.93,19.0,21.93
+ORD00786,2025-07-14,C0035,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,3,83.73,0.1,226.07,126.0,100.07
+ORD00450,2025-07-15,C0071,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,1,28.62,0.0,28.62,13.0,15.62
+ORD00667,2025-07-15,C0003,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,3,72.66,0.1,196.18,93.0,103.18
+ORD00411,2025-07-16,C0166,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Online,1,169.62,0.05,161.14,92.0,69.14
+ORD00429,2025-07-16,C0168,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,In-store,4,58.14,0.15,197.68,96.0,101.68
+ORD00564,2025-07-16,C0102,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,4,10.41,0.05,39.56,14.0,25.56
+ORD00155,2025-07-18,C0108,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Marketplace,2,6.74,0.15,11.46,4.4,7.06
+ORD00482,2025-07-18,C0012,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,In-store,4,53.84,0.1,193.82,96.0,97.82
+ORD00865,2025-07-18,C0113,P006,Office Chair,Home & Office,Furniture,North,Delhi,Online,1,189.0,0.0,189.0,92.0,97.0
+ORD00034,2025-07-19,C0170,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,Marketplace,1,36.09,0.15,30.68,16.0,14.68
+ORD00800,2025-07-19,C0081,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,1,57.47,0.05,54.6,24.0,30.6
+ORD00827,2025-07-19,C0077,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Marketplace,1,61.93,0.05,58.83,28.0,30.83
+ORD00992,2025-07-19,C0087,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,In-store,1,179.65,0.0,179.65,92.0,87.65
+ORD00309,2025-07-21,C0006,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,In-store,2,17.19,0.0,34.38,14.0,20.38
+ORD00440,2025-07-21,C0052,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Online,1,43.35,0.0,43.35,19.0,24.35
+ORD00040,2025-07-22,C0003,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,In-store,2,58.76,0.0,117.52,48.0,69.52
+ORD00677,2025-07-22,C0134,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,3,37.45,0.15,95.5,48.0,47.5
+ORD00972,2025-07-22,C0102,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,In-store,2,6.06,0.0,12.12,4.4,7.72
+ORD00937,2025-07-23,C0089,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,In-store,1,53.87,0.05,51.18,24.0,27.18
+ORD00171,2025-07-24,C0096,P007,Notebook Set,Stationery,Paper,North,Delhi,Online,1,9.69,0.05,9.21,3.5,5.71
+ORD00647,2025-07-24,C0018,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Online,1,171.36,0.0,171.36,92.0,79.36
+ORD00737,2025-07-24,C0124,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,3,16.93,0.0,50.79,21.0,29.79
+ORD00191,2025-07-25,C0057,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,17.44,0.05,16.57,7.0,9.57
+ORD00432,2025-07-25,C0084,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,3,93.93,0.05,267.7,126.0,141.7
+ORD00447,2025-07-25,C0006,P006,Office Chair,Home & Office,Furniture,North,Delhi,Online,2,173.04,0.0,346.08,184.0,162.08
+ORD00512,2025-07-26,C0076,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,2,31.05,0.1,55.89,26.0,29.89
+ORD00871,2025-07-26,C0032,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,Marketplace,2,41.41,0.1,74.54,38.0,36.54
+ORD00108,2025-07-29,C0073,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Marketplace,2,6.0,0.05,11.4,4.4,7.0
+ORD00249,2025-07-29,C0116,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,In-store,1,63.09,0.0,63.09,28.0,35.09
+ORD00559,2025-07-29,C0056,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,2,85.49,0.1,153.88,84.0,69.88
+ORD00029,2025-07-30,C0016,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,In-store,2,6.99,0.0,13.98,4.4,9.58
+ORD00626,2025-07-30,C0160,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Marketplace,3,68.32,0.0,204.96,84.0,120.96
+ORD00672,2025-07-30,C0148,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Marketplace,3,96.66,0.0,289.98,126.0,163.98
+ORD00689,2025-07-30,C0097,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Online,1,17.02,0.1,15.32,7.0,8.32
+ORD00838,2025-07-30,C0124,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Marketplace,1,19.37,0.15,16.46,7.0,9.46
+ORD00859,2025-07-30,C0073,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,In-store,1,89.21,0.0,89.21,42.0,47.21
+ORD00903,2025-07-30,C0119,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,In-store,3,17.17,0.1,46.36,21.0,25.36
+ORD00554,2025-07-31,C0159,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,2,42.08,0.15,71.54,36.0,35.54
+ORD00678,2025-07-31,C0170,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,In-store,3,51.69,0.0,155.07,72.0,83.07
+ORD00773,2025-07-31,C0117,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Online,1,178.66,0.0,178.66,92.0,86.66
+ORD00797,2025-07-31,C0143,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,Marketplace,3,43.55,0.05,124.12,57.0,67.12
+ORD00147,2025-08-01,C0136,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Marketplace,1,55.34,0.05,52.57,24.0,28.57
+ORD00718,2025-08-01,C0019,P006,Office Chair,Home & Office,Furniture,North,Delhi,In-store,3,173.25,0.0,519.75,276.0,243.75
+ORD00792,2025-08-01,C0003,P007,Notebook Set,Stationery,Paper,North,Delhi,Marketplace,1,10.09,0.0,10.09,3.5,6.59
+ORD00885,2025-08-01,C0011,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Online,2,54.45,0.15,92.56,48.0,44.56
+ORD00076,2025-08-03,C0057,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,In-store,3,19.14,0.1,51.68,21.0,30.68
+ORD00214,2025-08-03,C0014,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Marketplace,3,51.81,0.05,147.66,72.0,75.66
+ORD00312,2025-08-03,C0009,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,In-store,1,60.49,0.15,51.42,28.0,23.42
+ORD00513,2025-08-03,C0049,P007,Notebook Set,Stationery,Paper,East,Kolkata,In-store,3,10.12,0.15,25.81,10.5,15.31
+ORD00668,2025-08-04,C0137,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,5,6.85,0.15,29.11,11.0,18.11
+ORD00991,2025-08-04,C0097,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Marketplace,2,35.48,0.05,67.41,32.0,35.41
+ORD00046,2025-08-05,C0042,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Marketplace,1,36.51,0.05,34.68,16.0,18.68
+ORD00221,2025-08-05,C0108,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Marketplace,1,84.55,0.0,84.55,42.0,42.55
+ORD00661,2025-08-05,C0118,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Online,1,6.33,0.0,6.33,2.2,4.13
+ORD00110,2025-08-06,C0037,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Online,1,84.94,0.05,80.69,42.0,38.69
+ORD00234,2025-08-06,C0076,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,In-store,2,94.63,0.15,160.87,84.0,76.87
+ORD00294,2025-08-07,C0036,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,In-store,1,18.48,0.0,18.48,7.0,11.48
+ORD00317,2025-08-07,C0135,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,In-store,1,17.54,0.1,15.79,7.0,8.79
+ORD00883,2025-08-07,C0140,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Online,1,193.69,0.15,164.64,92.0,72.64
+ORD00088,2025-08-08,C0108,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,1,30.7,0.0,30.7,13.0,17.7
+ORD00177,2025-08-08,C0156,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Marketplace,2,18.4,0.0,36.8,14.0,22.8
+ORD00632,2025-08-08,C0179,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Marketplace,3,68.66,0.15,175.08,93.0,82.08
+ORD00988,2025-08-08,C0064,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Online,1,167.22,0.0,167.22,92.0,75.22
+ORD00336,2025-08-09,C0050,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,4,55.2,0.0,220.8,96.0,124.8
+ORD00358,2025-08-09,C0123,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,In-store,1,29.13,0.0,29.13,13.0,16.13
+ORD00724,2025-08-09,C0097,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,2,45.44,0.0,90.88,38.0,52.88
+ORD00867,2025-08-09,C0027,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Online,2,74.61,0.05,141.76,62.0,79.76
+ORD00831,2025-08-10,C0104,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,1,43.68,0.1,39.31,19.0,20.31
+ORD00832,2025-08-11,C0143,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,In-store,2,17.92,0.0,35.84,14.0,21.84
+ORD00854,2025-08-11,C0136,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Marketplace,4,39.66,0.05,150.71,72.0,78.71
+ORD00894,2025-08-11,C0012,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,2,37.17,0.1,66.91,32.0,34.91
+ORD00077,2025-08-12,C0043,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,In-store,1,6.67,0.1,6.0,2.2,3.8
+ORD00421,2025-08-12,C0030,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,1,42.01,0.1,37.81,19.0,18.81
+ORD00113,2025-08-13,C0155,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,In-store,1,89.01,0.05,84.56,42.0,42.56
+ORD00211,2025-08-13,C0157,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,In-store,1,41.39,0.1,37.25,18.0,19.25
+ORD00595,2025-08-13,C0137,P007,Notebook Set,Stationery,Paper,East,Kolkata,Online,3,9.24,0.0,27.72,10.5,17.22
+ORD00388,2025-08-14,C0077,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Online,5,16.85,0.0,84.25,35.0,49.25
+ORD00483,2025-08-14,C0039,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Marketplace,1,6.25,0.0,6.25,2.2,4.05
+ORD00742,2025-08-14,C0029,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Marketplace,1,39.18,0.0,39.18,18.0,21.18
+ORD00770,2025-08-14,C0109,P007,Notebook Set,Stationery,Paper,West,Mumbai,In-store,3,9.65,0.0,28.95,10.5,18.45
+ORD00851,2025-08-14,C0014,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Marketplace,1,46.68,0.05,44.35,19.0,25.35
+ORD00928,2025-08-14,C0171,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,In-store,1,35.34,0.0,35.34,16.0,19.34
+ORD00047,2025-08-15,C0140,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Online,2,16.87,0.0,33.74,14.0,19.74
+ORD00116,2025-08-15,C0024,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,In-store,5,34.63,0.1,155.84,80.0,75.84
+ORD00183,2025-08-15,C0111,P007,Notebook Set,Stationery,Paper,West,Mumbai,Online,1,10.01,0.05,9.51,3.5,6.01
+ORD00686,2025-08-15,C0001,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Marketplace,1,33.06,0.0,33.06,16.0,17.06
+ORD00760,2025-08-15,C0048,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Online,1,42.74,0.0,42.74,19.0,23.74
+ORD00803,2025-08-16,C0049,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,3,19.16,0.0,57.48,21.0,36.48
+ORD00243,2025-08-17,C0052,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Online,1,74.65,0.1,67.19,31.0,36.19
+ORD00451,2025-08-17,C0128,P003,USB-C Hub,Electronics,Accessories,North,Delhi,In-store,2,56.02,0.05,106.44,48.0,58.44
+ORD00587,2025-08-17,C0132,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,1,6.65,0.05,6.32,2.2,4.12
+ORD00778,2025-08-17,C0001,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Marketplace,1,32.93,0.0,32.93,16.0,16.93
+ORD00004,2025-08-18,C0179,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,In-store,3,59.86,0.0,179.58,84.0,95.58
+ORD00195,2025-08-18,C0161,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,In-store,2,32.32,0.05,61.41,26.0,35.41
+ORD00212,2025-08-18,C0050,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,In-store,1,75.2,0.1,67.68,31.0,36.68
+ORD00364,2025-08-18,C0140,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Online,2,65.35,0.1,117.63,56.0,61.63
+ORD00217,2025-08-19,C0061,P006,Office Chair,Home & Office,Furniture,North,Delhi,In-store,1,177.01,0.05,168.16,92.0,76.16
+ORD00261,2025-08-19,C0158,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,In-store,1,67.64,0.1,60.88,31.0,29.88
+ORD00321,2025-08-19,C0069,P006,Office Chair,Home & Office,Furniture,North,Delhi,In-store,2,189.48,0.0,378.96,184.0,194.96
+ORD00375,2025-08-19,C0072,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Marketplace,1,67.12,0.0,67.12,28.0,39.12
+ORD00389,2025-08-19,C0061,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,3,32.68,0.0,98.04,48.0,50.04
+ORD00592,2025-08-19,C0137,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Online,1,27.67,0.0,27.67,13.0,14.67
+ORD00710,2025-08-19,C0098,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Marketplace,2,34.73,0.15,59.04,32.0,27.04
+ORD00982,2025-08-19,C0143,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Marketplace,1,166.63,0.0,166.63,92.0,74.63
+ORD00557,2025-08-20,C0091,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Marketplace,3,85.98,0.05,245.04,126.0,119.04
+ORD00907,2025-08-20,C0056,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,1,6.75,0.1,6.08,2.2,3.88
+ORD00109,2025-08-21,C0170,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,4,94.13,0.15,320.04,168.0,152.04
+ORD00299,2025-08-21,C0138,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,1,46.44,0.1,41.8,19.0,22.8
+ORD00066,2025-08-22,C0103,P007,Notebook Set,Stationery,Paper,Central,Bhopal,Online,1,10.3,0.1,9.27,3.5,5.77
+ORD00132,2025-08-22,C0020,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,In-store,1,40.98,0.0,40.98,18.0,22.98
+ORD00501,2025-08-22,C0130,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,In-store,2,38.54,0.1,69.37,36.0,33.37
+ORD00527,2025-08-22,C0088,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,2,43.82,0.0,87.64,38.0,49.64
+ORD00785,2025-08-22,C0083,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,1,41.65,0.05,39.57,19.0,20.57
+ORD00264,2025-08-23,C0127,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,2,64.94,0.05,123.39,62.0,61.39
+ORD00377,2025-08-23,C0153,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,2,89.84,0.05,170.7,84.0,86.7
+ORD00561,2025-08-23,C0002,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Marketplace,4,28.24,0.1,101.66,52.0,49.66
+ORD00190,2025-08-24,C0112,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,47.47,0.0,47.47,19.0,28.47
+ORD00279,2025-08-24,C0157,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,In-store,2,18.5,0.05,35.15,14.0,21.15
+ORD00401,2025-08-24,C0001,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,4,37.8,0.1,136.08,72.0,64.08
+ORD00699,2025-08-24,C0100,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,Marketplace,2,48.46,0.1,87.23,38.0,49.23
+ORD00449,2025-08-25,C0128,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Online,4,39.56,0.1,142.42,72.0,70.42
+ORD00601,2025-08-25,C0026,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,1,30.81,0.05,29.27,13.0,16.27
+ORD00942,2025-08-25,C0098,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,3,42.38,0.0,127.14,57.0,70.14
+ORD00069,2025-08-26,C0157,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Marketplace,5,30.45,0.1,137.03,65.0,72.03
+ORD00310,2025-08-26,C0064,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,In-store,1,29.41,0.0,29.41,13.0,16.41
+ORD00434,2025-08-26,C0140,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Online,5,194.33,0.0,971.65,460.0,511.65
+ORD00840,2025-08-27,C0121,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,Marketplace,2,18.31,0.0,36.62,14.0,22.62
+ORD00112,2025-08-28,C0139,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,In-store,2,48.18,0.15,81.91,38.0,43.91
+ORD00149,2025-08-28,C0143,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,In-store,3,86.04,0.1,232.31,126.0,106.31
+ORD00709,2025-08-28,C0136,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Online,4,35.3,0.0,141.2,64.0,77.2
+ORD00052,2025-08-29,C0059,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,3,69.55,0.05,198.22,93.0,105.22
+ORD00226,2025-08-29,C0092,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,Online,5,38.41,0.0,192.05,90.0,102.05
+ORD00763,2025-08-29,C0036,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Online,1,44.18,0.1,39.76,19.0,20.76
+ORD00906,2025-08-29,C0179,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Online,1,45.21,0.1,40.69,19.0,21.69
+ORD00918,2025-08-29,C0116,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,2,45.23,0.05,85.94,38.0,47.94
+ORD00125,2025-08-30,C0131,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Marketplace,2,68.69,0.15,116.77,62.0,54.77
+ORD00642,2025-08-30,C0021,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Marketplace,1,62.53,0.05,59.4,28.0,31.4
+ORD00130,2025-08-31,C0127,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Online,1,46.17,0.0,46.17,19.0,27.17
+ORD00506,2025-08-31,C0156,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,In-store,2,50.67,0.05,96.27,48.0,48.27
+ORD00371,2025-09-01,C0077,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,2,89.31,0.0,178.62,84.0,94.62
+ORD00888,2025-09-01,C0116,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,1,46.0,0.15,39.1,19.0,20.1
+ORD00971,2025-09-01,C0173,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Online,1,32.38,0.1,29.14,13.0,16.14
+ORD00405,2025-09-02,C0003,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,2,90.27,0.1,162.49,84.0,78.49
+ORD00215,2025-09-04,C0032,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,In-store,4,186.08,0.15,632.67,368.0,264.67
+ORD00537,2025-09-04,C0147,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Marketplace,1,184.93,0.0,184.93,92.0,92.93
+ORD00099,2025-09-05,C0026,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Online,5,35.13,0.05,166.87,80.0,86.87
+ORD00142,2025-09-05,C0180,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,In-store,1,87.96,0.05,83.56,42.0,41.56
+ORD00259,2025-09-05,C0089,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,In-store,1,6.12,0.05,5.81,2.2,3.61
+ORD00804,2025-09-05,C0133,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,1,43.75,0.0,43.75,19.0,24.75
+ORD00022,2025-09-06,C0141,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Online,3,84.64,0.1,228.53,126.0,102.53
+ORD00033,2025-09-06,C0098,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,3,6.91,0.0,20.73,6.6,14.13
+ORD00122,2025-09-06,C0041,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,In-store,5,91.56,0.0,457.8,210.0,247.8
+ORD00208,2025-09-06,C0026,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,5,66.13,0.05,314.12,155.0,159.12
+ORD00454,2025-09-06,C0007,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,In-store,2,176.78,0.0,353.56,184.0,169.56
+ORD00846,2025-09-06,C0065,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,2,95.05,0.05,180.59,84.0,96.59
+ORD00035,2025-09-07,C0139,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,1,59.11,0.15,50.24,24.0,26.24
+ORD00395,2025-09-08,C0116,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Online,2,56.11,0.1,101.0,48.0,53.0
+ORD00167,2025-09-09,C0038,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Online,1,41.97,0.15,35.67,19.0,16.67
+ORD00866,2025-09-09,C0037,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Marketplace,1,71.62,0.0,71.62,31.0,40.62
+ORD00946,2025-09-09,C0018,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Marketplace,1,46.9,0.1,42.21,19.0,23.21
+ORD00472,2025-09-10,C0148,P007,Notebook Set,Stationery,Paper,West,Mumbai,Marketplace,2,9.35,0.1,16.83,7.0,9.83
+ORD00538,2025-09-10,C0066,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,3,51.25,0.0,153.75,72.0,81.75
+ORD00980,2025-09-10,C0067,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,1,6.49,0.15,5.52,2.2,3.32
+ORD00139,2025-09-12,C0066,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Marketplace,1,66.42,0.1,59.78,28.0,31.78
+ORD00144,2025-09-12,C0159,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,In-store,2,34.16,0.0,68.32,32.0,36.32
+ORD00426,2025-09-12,C0043,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,In-store,1,6.49,0.15,5.52,2.2,3.32
+ORD00893,2025-09-12,C0073,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,2,50.97,0.05,96.84,48.0,48.84
+ORD00553,2025-09-13,C0027,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,1,6.49,0.0,6.49,2.2,4.29
+ORD00877,2025-09-13,C0015,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,In-store,5,16.6,0.05,78.85,35.0,43.85
+ORD00975,2025-09-13,C0092,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,In-store,2,36.42,0.1,65.56,32.0,33.56
+ORD00772,2025-09-14,C0035,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,In-store,3,96.29,0.15,245.54,126.0,119.54
+ORD00993,2025-09-15,C0052,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,1,29.03,0.1,26.13,13.0,13.13
+ORD00070,2025-09-16,C0116,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,1,9.45,0.1,8.5,3.5,5.0
+ORD00997,2025-09-16,C0103,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,2,33.95,0.1,61.11,32.0,29.11
+ORD00019,2025-09-17,C0040,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,In-store,3,90.1,0.0,270.3,126.0,144.3
+ORD00037,2025-09-18,C0104,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,1,83.77,0.0,83.77,42.0,41.77
+ORD00428,2025-09-18,C0121,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,3,36.87,0.0,110.61,54.0,56.61
+ORD00627,2025-09-19,C0153,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Marketplace,2,34.11,0.1,61.4,32.0,29.4
+ORD00674,2025-09-19,C0119,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Marketplace,4,6.37,0.05,24.21,8.8,15.41
+ORD00304,2025-09-20,C0006,P007,Notebook Set,Stationery,Paper,East,Kolkata,In-store,2,10.08,0.05,19.15,7.0,12.15
+ORD00263,2025-09-21,C0101,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Marketplace,3,6.49,0.0,19.47,6.6,12.87
+ORD00578,2025-09-21,C0034,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,1,86.81,0.05,82.47,42.0,40.47
+ORD00487,2025-09-22,C0045,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Online,1,69.66,0.1,62.69,28.0,34.69
+ORD00999,2025-09-22,C0069,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,2,56.4,0.1,101.52,48.0,53.52
+ORD00615,2025-09-23,C0011,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Marketplace,2,178.68,0.0,357.36,184.0,173.36
+ORD00953,2025-09-23,C0027,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,3,34.5,0.0,103.5,48.0,55.5
+ORD00354,2025-09-24,C0127,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Online,1,52.96,0.05,50.31,24.0,26.31
+ORD00090,2025-09-25,C0120,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,2,32.0,0.1,57.6,26.0,31.6
+ORD00275,2025-09-26,C0009,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Marketplace,3,29.42,0.0,88.26,39.0,49.26
+ORD00768,2025-09-26,C0063,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,2,29.76,0.0,59.52,26.0,33.52
+ORD00337,2025-09-27,C0104,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,In-store,1,34.41,0.05,32.69,16.0,16.69
+ORD00453,2025-09-27,C0123,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Marketplace,3,75.47,0.05,215.09,93.0,122.09
+ORD00461,2025-09-27,C0088,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Marketplace,1,6.61,0.0,6.61,2.2,4.41
+ORD00955,2025-09-27,C0118,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,2,18.86,0.1,33.95,14.0,19.95
+ORD00341,2025-09-28,C0122,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,In-store,1,42.35,0.15,36.0,18.0,18.0
+ORD00169,2025-09-29,C0168,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,Marketplace,2,34.6,0.0,69.2,32.0,37.2
+ORD00335,2025-09-29,C0179,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,2,43.45,0.15,73.87,38.0,35.87
+ORD00630,2025-09-30,C0139,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,Online,1,18.45,0.15,15.68,7.0,8.68
+ORD00853,2025-09-30,C0038,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Marketplace,2,68.76,0.05,130.64,62.0,68.64
+ORD01000,2025-09-30,C0134,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Online,4,67.35,0.0,269.4,112.0,157.4
+ORD00302,2025-10-02,C0175,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,1,55.17,0.0,55.17,24.0,31.17
+ORD00419,2025-10-02,C0131,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Online,1,16.79,0.0,16.79,7.0,9.79
+ORD00442,2025-10-02,C0024,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Online,2,178.93,0.0,357.86,184.0,173.86
+ORD00872,2025-10-02,C0094,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Marketplace,2,177.13,0.0,354.26,184.0,170.26
+ORD00879,2025-10-02,C0126,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,1,51.22,0.0,51.22,24.0,27.22
+ORD00128,2025-10-03,C0117,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,1,6.76,0.1,6.08,2.2,3.88
+ORD00386,2025-10-03,C0141,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Marketplace,3,35.36,0.1,95.47,48.0,47.47
+ORD00392,2025-10-03,C0069,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,Marketplace,5,53.17,0.15,225.97,120.0,105.97
+ORD00769,2025-10-03,C0049,P007,Notebook Set,Stationery,Paper,North,Delhi,In-store,2,10.02,0.0,20.04,7.0,13.04
+ORD00209,2025-10-04,C0034,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,1,43.81,0.15,37.24,19.0,18.24
+ORD00586,2025-10-04,C0132,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,45.11,0.05,42.85,19.0,23.85
+ORD00306,2025-10-05,C0105,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,5,39.81,0.05,189.1,90.0,99.1
+ORD00708,2025-10-05,C0083,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Marketplace,1,42.73,0.05,40.59,19.0,21.59
+ORD00810,2025-10-05,C0147,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Online,1,169.67,0.05,161.19,92.0,69.19
+ORD00231,2025-10-06,C0092,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Online,1,6.64,0.05,6.31,2.2,4.11
+ORD00291,2025-10-06,C0120,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,In-store,4,16.94,0.15,57.6,28.0,29.6
+ORD00610,2025-10-06,C0058,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,2,16.98,0.1,30.56,14.0,16.56
+ORD00634,2025-10-06,C0148,P007,Notebook Set,Stationery,Paper,West,Mumbai,Marketplace,1,10.32,0.0,10.32,3.5,6.82
+ORD00002,2025-10-07,C0060,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Marketplace,1,83.22,0.0,83.22,42.0,41.22
+ORD00331,2025-10-07,C0135,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Online,4,6.53,0.0,26.12,8.8,17.32
+ORD00416,2025-10-07,C0005,P011,Yoga Mat,Lifestyle,Fitness,South,Bengaluru,Marketplace,3,32.17,0.0,96.51,39.0,57.51
+ORD00931,2025-10-07,C0147,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,2,17.4,0.05,33.06,14.0,19.06
+ORD00566,2025-10-08,C0075,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Marketplace,2,171.38,0.15,291.35,184.0,107.35
+ORD00680,2025-10-08,C0027,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,3,40.14,0.0,120.42,54.0,66.42
+ORD00452,2025-10-09,C0052,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Marketplace,1,6.37,0.1,5.73,2.2,3.53
+ORD00581,2025-10-09,C0048,P006,Office Chair,Home & Office,Furniture,North,Delhi,Marketplace,3,174.74,0.0,524.22,276.0,248.22
+ORD00648,2025-10-09,C0058,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Marketplace,4,34.14,0.05,129.73,64.0,65.73
+ORD00123,2025-10-10,C0119,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Online,1,38.23,0.0,38.23,18.0,20.23
+ORD00170,2025-10-10,C0087,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,1,47.78,0.1,43.0,19.0,24.0
+ORD00325,2025-10-10,C0079,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,1,180.96,0.05,171.91,92.0,79.91
+ORD00607,2025-10-10,C0036,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Marketplace,2,83.97,0.05,159.54,84.0,75.54
+ORD00328,2025-10-11,C0085,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Online,2,62.86,0.0,125.72,56.0,69.72
+ORD00433,2025-10-11,C0160,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,1,6.27,0.05,5.96,2.2,3.76
+ORD00485,2025-10-11,C0176,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,In-store,3,39.47,0.15,100.65,54.0,46.65
+ORD00943,2025-10-11,C0078,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,In-store,3,6.28,0.15,16.01,6.6,9.41
+ORD00095,2025-10-12,C0024,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,In-store,2,69.89,0.0,139.78,62.0,77.78
+ORD00490,2025-10-12,C0004,P007,Notebook Set,Stationery,Paper,Central,Bhopal,Marketplace,1,9.63,0.1,8.67,3.5,5.17
+ORD00824,2025-10-12,C0154,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,1,96.55,0.0,96.55,42.0,54.55
+ORD00269,2025-10-13,C0011,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Online,1,180.25,0.15,153.21,92.0,61.21
+ORD00320,2025-10-13,C0166,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,Online,1,17.28,0.05,16.42,7.0,9.42
+ORD00638,2025-10-13,C0079,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,1,6.55,0.05,6.22,2.2,4.02
+ORD00516,2025-10-14,C0079,P003,USB-C Hub,Electronics,Accessories,West,Mumbai,In-store,2,52.55,0.0,105.1,48.0,57.1
+ORD00650,2025-10-14,C0066,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,Marketplace,1,96.43,0.15,81.97,42.0,39.97
+ORD00944,2025-10-14,C0068,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,In-store,1,47.09,0.0,47.09,19.0,28.09
+ORD00267,2025-10-15,C0116,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Marketplace,2,65.21,0.15,110.86,62.0,48.86
+ORD00584,2025-10-15,C0165,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,1,29.25,0.0,29.25,13.0,16.25
+ORD00985,2025-10-15,C0097,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,1,52.91,0.15,44.97,24.0,20.97
+ORD00104,2025-10-16,C0156,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Marketplace,5,32.85,0.1,147.83,80.0,67.83
+ORD00790,2025-10-16,C0157,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,Online,2,6.49,0.0,12.98,4.4,8.58
+ORD00039,2025-10-17,C0062,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,In-store,4,17.14,0.05,65.13,28.0,37.13
+ORD00160,2025-10-17,C0056,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Online,3,70.6,0.15,180.03,93.0,87.03
+ORD00338,2025-10-17,C0168,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,1,73.66,0.0,73.66,31.0,42.66
+ORD00400,2025-10-17,C0026,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Marketplace,4,6.76,0.0,27.04,8.8,18.24
+ORD00439,2025-10-18,C0067,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,In-store,2,37.63,0.05,71.5,36.0,35.5
+ORD00815,2025-10-18,C0025,P003,USB-C Hub,Electronics,Accessories,North,Delhi,In-store,3,58.68,0.1,158.44,72.0,86.44
+ORD00038,2025-10-19,C0169,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Marketplace,2,71.33,0.1,128.39,62.0,66.39
+ORD00500,2025-10-19,C0064,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Online,1,42.12,0.0,42.12,18.0,24.12
+ORD00617,2025-10-19,C0133,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,In-store,2,53.8,0.0,107.6,48.0,59.6
+ORD00984,2025-10-19,C0121,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,2,30.88,0.15,52.5,26.0,26.5
+ORD00569,2025-10-20,C0074,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,2,31.88,0.15,54.2,26.0,28.2
+ORD00102,2025-10-21,C0065,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,2,34.1,0.0,68.2,32.0,36.2
+ORD00189,2025-10-21,C0044,P007,Notebook Set,Stationery,Paper,East,Kolkata,Marketplace,1,9.84,0.05,9.35,3.5,5.85
+ORD00282,2025-10-21,C0038,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,In-store,1,32.29,0.05,30.68,13.0,17.68
+ORD00486,2025-10-21,C0129,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Marketplace,1,68.81,0.0,68.81,31.0,37.81
+ORD00651,2025-10-22,C0087,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,In-store,5,35.34,0.0,176.7,80.0,96.7
+ORD00666,2025-10-22,C0143,P011,Yoga Mat,Lifestyle,Fitness,South,Bengaluru,In-store,3,31.05,0.0,93.15,39.0,54.15
+ORD00735,2025-10-22,C0038,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,Online,1,17.38,0.1,15.64,7.0,8.64
+ORD00563,2025-10-24,C0083,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Marketplace,1,56.38,0.15,47.92,24.0,23.92
+ORD00845,2025-10-24,C0007,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,In-store,1,59.3,0.15,50.4,24.0,26.4
+ORD00602,2025-10-25,C0026,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,1,6.67,0.0,6.67,2.2,4.47
+ORD00609,2025-10-25,C0142,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,In-store,3,62.0,0.0,186.0,84.0,102.0
+ORD00296,2025-10-26,C0016,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,1,46.1,0.0,46.1,19.0,27.1
+ORD00303,2025-10-26,C0117,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,4,6.43,0.0,25.72,8.8,16.92
+ORD00441,2025-10-27,C0105,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Online,1,89.26,0.05,84.8,42.0,42.8
+ORD00579,2025-10-27,C0011,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,Online,1,36.16,0.0,36.16,16.0,20.16
+ORD00285,2025-10-28,C0164,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,1,74.53,0.0,74.53,31.0,43.53
+ORD00503,2025-10-28,C0177,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Online,1,18.96,0.05,18.01,7.0,11.01
+ORD00163,2025-10-29,C0135,P006,Office Chair,Home & Office,Furniture,North,Delhi,Online,1,167.1,0.1,150.39,92.0,58.39
+ORD00390,2025-10-29,C0043,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,3,45.78,0.1,123.61,57.0,66.61
+ORD00492,2025-10-29,C0074,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Marketplace,4,65.64,0.0,262.56,112.0,150.56
+ORD00966,2025-10-29,C0098,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,In-store,2,51.54,0.05,97.93,48.0,49.93
+ORD00622,2025-10-30,C0152,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Online,1,50.97,0.15,43.32,24.0,19.32
+ORD00822,2025-10-30,C0045,P007,Notebook Set,Stationery,Paper,East,Kolkata,Marketplace,2,9.74,0.0,19.48,7.0,12.48
+ORD00848,2025-10-30,C0067,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Marketplace,2,44.05,0.0,88.1,38.0,50.1
+ORD00091,2025-10-31,C0072,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,In-store,3,36.84,0.0,110.52,48.0,62.52
+ORD00361,2025-10-31,C0054,P009,Water Bottle,Lifestyle,Drinkware,South,Bengaluru,In-store,2,18.13,0.1,32.63,14.0,18.63
+ORD00531,2025-11-01,C0107,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,2,36.92,0.0,73.84,36.0,37.84
+ORD00850,2025-11-01,C0061,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Marketplace,3,54.22,0.1,146.39,72.0,74.39
+ORD00381,2025-11-02,C0178,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Marketplace,1,52.23,0.15,44.4,24.0,20.4
+ORD00455,2025-11-02,C0121,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,Marketplace,4,73.11,0.0,292.44,124.0,168.44
+ORD00644,2025-11-02,C0169,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Marketplace,2,39.6,0.0,79.2,36.0,43.2
+ORD00750,2025-11-02,C0144,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,Marketplace,1,17.99,0.1,16.19,7.0,9.19
+ORD00957,2025-11-02,C0057,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Online,1,17.43,0.0,17.43,7.0,10.43
+ORD00185,2025-11-03,C0066,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,1,42.84,0.0,42.84,18.0,24.84
+ORD00313,2025-11-03,C0060,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,1,27.8,0.1,25.02,13.0,12.02
+ORD00315,2025-11-03,C0057,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,1,31.8,0.15,27.03,13.0,14.03
+ORD00861,2025-11-03,C0034,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,In-store,2,28.17,0.15,47.89,26.0,21.89
+ORD00175,2025-11-04,C0169,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,In-store,1,35.03,0.0,35.03,16.0,19.03
+ORD00781,2025-11-04,C0054,P001,Wireless Mouse,Electronics,Accessories,South,Bengaluru,Online,4,38.57,0.15,131.14,72.0,59.14
+ORD00003,2025-11-05,C0108,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Online,1,40.95,0.15,34.81,18.0,16.81
+ORD00468,2025-11-05,C0037,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,In-store,1,181.88,0.1,163.69,92.0,71.69
+ORD00783,2025-11-05,C0046,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,4,32.47,0.1,116.89,64.0,52.89
+ORD00619,2025-11-06,C0020,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,4,39.61,0.0,158.44,72.0,86.44
+ORD00819,2025-11-06,C0084,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Marketplace,2,64.01,0.0,128.02,56.0,72.02
+ORD00534,2025-11-07,C0159,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Online,1,47.86,0.15,40.68,19.0,21.68
+ORD00789,2025-11-08,C0034,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Marketplace,2,194.25,0.05,369.07,184.0,185.07
+ORD00378,2025-11-09,C0159,P007,Notebook Set,Stationery,Paper,Central,Bhopal,Online,1,9.75,0.1,8.78,3.5,5.28
+ORD00899,2025-11-09,C0162,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,In-store,1,6.11,0.0,6.11,2.2,3.91
+ORD00248,2025-11-10,C0135,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,In-store,1,97.18,0.1,87.46,42.0,45.46
+ORD00422,2025-11-10,C0031,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Online,1,67.5,0.0,67.5,28.0,39.5
+ORD00713,2025-11-10,C0134,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Marketplace,1,33.99,0.0,33.99,16.0,17.99
+ORD00761,2025-11-10,C0060,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,Online,2,66.16,0.15,112.47,56.0,56.47
+ORD00771,2025-11-10,C0024,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,Marketplace,4,39.76,0.1,143.14,72.0,71.14
+ORD00829,2025-11-10,C0095,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,3,19.0,0.0,57.0,21.0,36.0
+ORD00254,2025-11-11,C0040,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,Online,2,17.04,0.15,28.97,14.0,14.97
+ORD00334,2025-11-12,C0004,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Online,1,6.52,0.1,5.87,2.2,3.67
+ORD00847,2025-11-12,C0155,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,3,32.27,0.0,96.81,48.0,48.81
+ORD00105,2025-11-13,C0151,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,In-store,1,74.56,0.05,70.83,31.0,39.83
+ORD00681,2025-11-13,C0059,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Online,2,58.38,0.05,110.92,48.0,62.92
+ORD00603,2025-11-14,C0169,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,In-store,1,89.28,0.15,75.89,42.0,33.89
+ORD00041,2025-11-15,C0034,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,In-store,1,62.01,0.05,58.91,28.0,30.91
+ORD00222,2025-11-15,C0138,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Online,1,6.91,0.15,5.87,2.2,3.67
+ORD00585,2025-11-15,C0099,P004,Bluetooth Speaker,Electronics,Audio,North,Delhi,In-store,2,67.98,0.0,135.96,62.0,73.96
+ORD00491,2025-11-16,C0038,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Marketplace,3,60.96,0.0,182.88,84.0,98.88
+ORD00998,2025-11-16,C0161,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,2,18.13,0.0,36.26,14.0,22.26
+ORD00121,2025-11-17,C0113,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Marketplace,1,6.54,0.05,6.21,2.2,4.01
+ORD00404,2025-11-17,C0001,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Online,1,32.7,0.0,32.7,16.0,16.7
+ORD00892,2025-11-17,C0176,P011,Yoga Mat,Lifestyle,Fitness,South,Bengaluru,In-store,1,28.52,0.0,28.52,13.0,15.52
+ORD00016,2025-11-18,C0120,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,Marketplace,2,53.98,0.15,91.77,48.0,43.77
+ORD00418,2025-11-18,C0022,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Marketplace,3,44.44,0.1,119.99,57.0,62.99
+ORD00890,2025-11-18,C0031,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Marketplace,1,35.31,0.0,35.31,16.0,19.31
+ORD00911,2025-11-18,C0076,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,In-store,4,87.58,0.0,350.32,168.0,182.32
+ORD00951,2025-11-18,C0081,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,2,52.06,0.05,98.91,48.0,50.91
+ORD00374,2025-11-19,C0158,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,2,54.39,0.0,108.78,48.0,60.78
+ORD00533,2025-11-19,C0070,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Marketplace,1,37.44,0.15,31.82,18.0,13.82
+ORD00223,2025-11-20,C0001,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Marketplace,1,16.96,0.1,15.26,7.0,8.26
+ORD00229,2025-11-20,C0010,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,In-store,1,57.42,0.1,51.68,24.0,27.68
+ORD00881,2025-11-20,C0044,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Marketplace,3,37.41,0.15,95.4,54.0,41.4
+ORD00396,2025-11-21,C0117,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,In-store,2,86.8,0.05,164.92,84.0,80.92
+ORD00518,2025-11-21,C0129,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Online,4,60.53,0.0,242.12,112.0,130.12
+ORD00653,2025-11-21,C0133,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Marketplace,3,69.01,0.05,196.68,93.0,103.68
+ORD00702,2025-11-21,C0031,P007,Notebook Set,Stationery,Paper,West,Mumbai,In-store,1,10.46,0.15,8.89,3.5,5.39
+ORD00502,2025-11-22,C0046,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,In-store,1,89.83,0.1,80.85,42.0,38.85
+ORD00994,2025-11-22,C0147,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,In-store,1,86.61,0.05,82.28,42.0,40.28
+ORD00001,2025-11-24,C0027,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Marketplace,3,86.32,0.0,258.96,126.0,132.96
+ORD00257,2025-11-24,C0124,P001,Wireless Mouse,Electronics,Accessories,East,Kolkata,Online,4,40.28,0.05,153.06,72.0,81.06
+ORD00298,2025-11-24,C0123,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,2,33.42,0.0,66.84,32.0,34.84
+ORD00685,2025-11-24,C0059,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,1,29.26,0.15,24.87,13.0,11.87
+ORD00945,2025-11-24,C0107,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Online,1,30.79,0.05,29.25,13.0,16.25
+ORD00054,2025-11-25,C0008,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Online,2,18.98,0.05,36.06,14.0,22.06
+ORD00330,2025-11-25,C0044,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Online,2,46.67,0.05,88.67,38.0,50.67
+ORD00593,2025-11-25,C0180,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Online,1,46.76,0.0,46.76,19.0,27.76
+ORD00731,2025-11-25,C0015,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,In-store,3,35.42,0.0,106.26,48.0,58.26
+ORD00166,2025-11-26,C0176,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,5,42.21,0.1,189.95,90.0,99.95
+ORD00550,2025-11-26,C0020,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,In-store,3,58.09,0.0,174.27,72.0,102.27
+ORD00620,2025-11-26,C0031,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Marketplace,1,33.07,0.15,28.11,16.0,12.11
+ORD00193,2025-11-27,C0155,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Online,1,52.84,0.0,52.84,24.0,28.84
+ORD00288,2025-11-27,C0045,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,In-store,2,38.28,0.0,76.56,36.0,40.56
+ORD00796,2025-11-27,C0086,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,In-store,1,54.64,0.15,46.44,24.0,22.44
+ORD00124,2025-11-28,C0107,P003,USB-C Hub,Electronics,Accessories,East,Kolkata,In-store,4,53.16,0.05,202.01,96.0,106.01
+ORD00153,2025-11-28,C0030,P002,Mechanical Keyboard,Electronics,Accessories,East,Kolkata,Online,4,87.14,0.1,313.7,168.0,145.7
+ORD00573,2025-11-28,C0178,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,1,18.81,0.05,17.87,7.0,10.87
+ORD00989,2025-11-28,C0030,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,In-store,1,36.04,0.05,34.24,16.0,18.24
+ORD00465,2025-11-29,C0092,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,Online,2,181.77,0.15,309.01,184.0,125.01
+ORD00673,2025-11-29,C0084,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Marketplace,1,31.34,0.05,29.77,13.0,16.77
+ORD00820,2025-11-29,C0062,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Marketplace,2,88.56,0.1,159.41,84.0,75.41
+ORD00032,2025-11-30,C0043,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,5,19.22,0.0,96.1,35.0,61.1
+ORD00043,2025-12-01,C0035,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,2,18.15,0.0,36.3,14.0,22.3
+ORD00265,2025-12-01,C0111,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Online,1,27.63,0.0,27.63,13.0,14.63
+ORD00384,2025-12-01,C0126,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Online,2,6.4,0.1,11.52,4.4,7.12
+ORD00476,2025-12-01,C0085,P003,USB-C Hub,Electronics,Accessories,Central,Bhopal,Online,4,51.97,0.0,207.88,96.0,111.88
+ORD00869,2025-12-01,C0039,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,4,30.78,0.05,116.96,52.0,64.96
+ORD00013,2025-12-02,C0068,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Online,4,6.64,0.0,26.56,8.8,17.76
+ORD00194,2025-12-02,C0145,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Marketplace,4,91.83,0.1,330.59,168.0,162.59
+ORD00205,2025-12-02,C0080,P012,Monitor Stand,Home & Office,Furniture,East,Kolkata,Marketplace,1,46.49,0.0,46.49,19.0,27.49
+ORD00232,2025-12-02,C0113,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,1,176.19,0.1,158.57,92.0,66.57
+ORD00511,2025-12-02,C0015,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,1,45.11,0.0,45.11,19.0,26.11
+ORD00717,2025-12-02,C0143,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Marketplace,2,6.63,0.05,12.6,4.4,8.2
+ORD00748,2025-12-02,C0028,P001,Wireless Mouse,Electronics,Accessories,North,Delhi,Online,1,38.53,0.05,36.6,18.0,18.6
+ORD00758,2025-12-02,C0048,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,In-store,1,65.59,0.0,65.59,28.0,37.59
+ORD00120,2025-12-03,C0160,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,In-store,1,17.09,0.05,16.24,7.0,9.24
+ORD00204,2025-12-03,C0090,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,In-store,1,65.85,0.0,65.85,28.0,37.85
+ORD00436,2025-12-03,C0108,P007,Notebook Set,Stationery,Paper,West,Mumbai,In-store,1,10.04,0.0,10.04,3.5,6.54
+ORD00862,2025-12-03,C0179,P011,Yoga Mat,Lifestyle,Fitness,Central,Bhopal,Online,3,28.48,0.0,85.44,39.0,46.44
+ORD00255,2025-12-04,C0008,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Online,1,69.4,0.0,69.4,28.0,41.4
+ORD00807,2025-12-04,C0083,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Online,1,46.85,0.0,46.85,19.0,27.85
+ORD00059,2025-12-06,C0104,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Marketplace,2,92.39,0.05,175.54,84.0,91.54
+ORD00159,2025-12-06,C0063,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Online,5,64.96,0.05,308.56,155.0,153.56
+ORD00541,2025-12-06,C0069,P011,Yoga Mat,Lifestyle,Fitness,South,Bengaluru,Marketplace,1,31.88,0.15,27.1,13.0,14.1
+ORD00549,2025-12-06,C0014,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Online,1,31.56,0.15,26.83,13.0,13.83
+ORD00612,2025-12-06,C0115,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,Online,2,72.87,0.0,145.74,62.0,83.74
+ORD00841,2025-12-06,C0080,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,2,30.18,0.15,51.31,26.0,25.31
+ORD00366,2025-12-07,C0085,P006,Office Chair,Home & Office,Furniture,South,Bengaluru,In-store,2,166.87,0.1,300.37,184.0,116.37
+ORD00398,2025-12-07,C0056,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,In-store,3,47.12,0.1,127.22,57.0,70.22
+ORD00466,2025-12-07,C0033,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Online,1,67.42,0.05,64.05,28.0,36.05
+ORD00924,2025-12-07,C0146,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,Online,3,44.6,0.05,127.11,57.0,70.11
+ORD00245,2025-12-08,C0041,P006,Office Chair,Home & Office,Furniture,North,Delhi,Marketplace,2,173.95,0.05,330.5,184.0,146.5
+ORD00484,2025-12-08,C0151,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Online,2,94.43,0.1,169.97,84.0,85.97
+ORD00976,2025-12-08,C0117,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Online,5,65.11,0.0,325.55,140.0,185.55
+ORD00823,2025-12-09,C0119,P002,Mechanical Keyboard,Electronics,Accessories,Central,Bhopal,In-store,3,84.44,0.15,215.32,126.0,89.32
+ORD00010,2025-12-10,C0042,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,In-store,2,33.15,0.0,66.3,32.0,34.3
+ORD00058,2025-12-10,C0160,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,In-store,1,75.02,0.05,71.27,31.0,40.27
+ORD00207,2025-12-10,C0055,P007,Notebook Set,Stationery,Paper,Central,Bhopal,In-store,1,9.77,0.0,9.77,3.5,6.27
+ORD00740,2025-12-10,C0153,P007,Notebook Set,Stationery,Paper,East,Kolkata,Marketplace,1,9.5,0.05,9.03,3.5,5.53
+ORD00765,2025-12-10,C0158,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,In-store,1,74.77,0.1,67.29,31.0,36.29
+ORD00115,2025-12-11,C0133,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Marketplace,1,36.42,0.1,32.78,16.0,16.78
+ORD00151,2025-12-11,C0028,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Marketplace,1,35.77,0.05,33.98,16.0,17.98
+ORD00322,2025-12-11,C0172,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,Marketplace,1,60.55,0.15,51.47,28.0,23.47
+ORD00379,2025-12-11,C0081,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Online,4,45.64,0.0,182.56,76.0,106.56
+ORD00784,2025-12-11,C0144,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Online,2,36.11,0.15,61.39,32.0,29.39
+ORD00646,2025-12-12,C0023,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,In-store,1,36.79,0.0,36.79,18.0,18.79
+ORD00857,2025-12-12,C0134,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,3,45.63,0.0,136.89,57.0,79.89
+ORD00658,2025-12-13,C0011,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,In-store,2,31.26,0.15,53.14,26.0,27.14
+ORD00858,2025-12-13,C0018,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Online,1,41.47,0.0,41.47,19.0,22.47
+ORD00986,2025-12-13,C0033,P006,Office Chair,Home & Office,Furniture,West,Mumbai,In-store,1,166.4,0.0,166.4,92.0,74.4
+ORD00145,2025-12-14,C0080,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,In-store,2,47.89,0.0,95.78,38.0,57.78
+ORD00213,2025-12-14,C0129,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Marketplace,2,62.72,0.1,112.9,56.0,56.9
+ORD00238,2025-12-14,C0009,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Online,1,55.94,0.1,50.35,24.0,26.35
+ORD00240,2025-12-14,C0036,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,Marketplace,1,6.76,0.15,5.75,2.2,3.55
+ORD00393,2025-12-14,C0071,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Marketplace,5,94.1,0.0,470.5,210.0,260.5
+ORD00547,2025-12-14,C0133,P009,Water Bottle,Lifestyle,Drinkware,Central,Bhopal,Marketplace,2,17.2,0.05,32.68,14.0,18.68
+ORD00631,2025-12-14,C0179,P011,Yoga Mat,Lifestyle,Fitness,East,Kolkata,Marketplace,2,29.37,0.0,58.74,26.0,32.74
+ORD00755,2025-12-14,C0080,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Marketplace,1,65.75,0.1,59.18,28.0,31.18
+ORD00828,2025-12-14,C0150,P005,Desk Lamp,Home & Office,Lighting,East,Kolkata,Online,2,37.31,0.0,74.62,32.0,42.62
+ORD00933,2025-12-14,C0115,P009,Water Bottle,Lifestyle,Drinkware,North,Delhi,In-store,1,17.71,0.0,17.71,7.0,10.71
+ORD00250,2025-12-15,C0164,P009,Water Bottle,Lifestyle,Drinkware,West,Mumbai,Marketplace,1,18.94,0.15,16.1,7.0,9.1
+ORD00519,2025-12-15,C0036,P007,Notebook Set,Stationery,Paper,Central,Bhopal,Online,1,9.28,0.0,9.28,3.5,5.78
+ORD00652,2025-12-15,C0018,P008,Gel Pen Pack,Stationery,Writing,Central,Bhopal,In-store,3,6.47,0.05,18.44,6.6,11.84
+ORD00656,2025-12-16,C0068,P004,Bluetooth Speaker,Electronics,Audio,East,Kolkata,Online,3,67.02,0.0,201.06,93.0,108.06
+ORD00087,2025-12-17,C0089,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,Marketplace,3,65.68,0.0,197.04,84.0,113.04
+ORD00135,2025-12-17,C0163,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Marketplace,3,34.62,0.0,103.86,48.0,55.86
+ORD00258,2025-12-17,C0113,P007,Notebook Set,Stationery,Paper,West,Mumbai,In-store,2,10.29,0.0,20.58,7.0,13.58
+ORD00629,2025-12-17,C0154,P007,Notebook Set,Stationery,Paper,South,Bengaluru,Online,2,9.47,0.15,16.1,7.0,9.1
+ORD00825,2025-12-17,C0024,P010,Travel Backpack,Lifestyle,Bags,East,Kolkata,Online,1,66.5,0.0,66.5,28.0,38.5
+ORD00045,2025-12-18,C0024,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Marketplace,2,28.8,0.0,57.6,26.0,31.6
+ORD00172,2025-12-18,C0025,P008,Gel Pen Pack,Stationery,Writing,North,Delhi,Marketplace,1,6.06,0.1,5.45,2.2,3.25
+ORD00410,2025-12-18,C0151,P008,Gel Pen Pack,Stationery,Writing,South,Bengaluru,Marketplace,1,6.08,0.0,6.08,2.2,3.88
+ORD00443,2025-12-18,C0038,P005,Desk Lamp,Home & Office,Lighting,Central,Bhopal,Online,1,36.87,0.05,35.03,16.0,19.03
+ORD00473,2025-12-18,C0076,P004,Bluetooth Speaker,Electronics,Audio,South,Bengaluru,Online,2,73.34,0.0,146.68,62.0,84.68
+ORD00590,2025-12-18,C0019,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Online,2,53.51,0.0,107.02,48.0,59.02
+ORD00762,2025-12-18,C0129,P001,Wireless Mouse,Electronics,Accessories,West,Mumbai,Marketplace,1,41.78,0.0,41.78,18.0,23.78
+ORD00368,2025-12-19,C0177,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Marketplace,1,63.86,0.15,54.28,28.0,26.28
+ORD00548,2025-12-19,C0124,P012,Monitor Stand,Home & Office,Furniture,Central,Bhopal,In-store,1,46.15,0.0,46.15,19.0,27.15
+ORD00766,2025-12-19,C0156,P006,Office Chair,Home & Office,Furniture,East,Kolkata,Marketplace,4,177.9,0.0,711.6,368.0,343.6
+ORD00236,2025-12-20,C0158,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,1,6.73,0.05,6.39,2.2,4.19
+ORD00543,2025-12-20,C0034,P008,Gel Pen Pack,Stationery,Writing,East,Kolkata,Marketplace,2,6.8,0.0,13.6,4.4,9.2
+ORD00670,2025-12-20,C0116,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,1,52.83,0.0,52.83,24.0,28.83
+ORD00864,2025-12-21,C0016,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,In-store,1,31.34,0.05,29.77,13.0,16.77
+ORD00118,2025-12-22,C0010,P008,Gel Pen Pack,Stationery,Writing,West,Mumbai,In-store,2,6.39,0.15,10.86,4.4,6.46
+ORD00178,2025-12-22,C0087,P005,Desk Lamp,Home & Office,Lighting,North,Delhi,In-store,1,36.12,0.05,34.31,16.0,18.31
+ORD00568,2025-12-22,C0123,P011,Yoga Mat,Lifestyle,Fitness,West,Mumbai,Marketplace,2,31.24,0.15,53.11,26.0,27.11
+ORD00604,2025-12-22,C0110,P010,Travel Backpack,Lifestyle,Bags,South,Bengaluru,Online,2,63.58,0.05,120.8,56.0,64.8
+ORD00744,2025-12-22,C0138,P002,Mechanical Keyboard,Electronics,Accessories,West,Mumbai,Online,2,83.12,0.0,166.24,84.0,82.24
+ORD00787,2025-12-22,C0157,P005,Desk Lamp,Home & Office,Lighting,West,Mumbai,Online,2,35.13,0.0,70.26,32.0,38.26
+ORD00844,2025-12-22,C0162,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,In-store,2,65.65,0.0,131.3,56.0,75.3
+ORD00958,2025-12-22,C0109,P003,USB-C Hub,Electronics,Accessories,South,Bengaluru,Marketplace,1,52.44,0.0,52.44,24.0,28.44
+ORD00973,2025-12-22,C0017,P010,Travel Backpack,Lifestyle,Bags,North,Delhi,In-store,3,69.07,0.0,207.21,84.0,123.21
+ORD00075,2025-12-23,C0077,P001,Wireless Mouse,Electronics,Accessories,Central,Bhopal,In-store,1,36.83,0.05,34.99,18.0,16.99
+ORD00318,2025-12-23,C0122,P007,Notebook Set,Stationery,Paper,East,Kolkata,Online,1,9.79,0.15,8.32,3.5,4.82
+ORD00406,2025-12-23,C0123,P006,Office Chair,Home & Office,Furniture,North,Delhi,Online,5,177.75,0.0,888.75,460.0,428.75
+ORD00641,2025-12-23,C0024,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Online,1,32.22,0.0,32.22,13.0,19.22
+ORD00662,2025-12-24,C0098,P009,Water Bottle,Lifestyle,Drinkware,East,Kolkata,Marketplace,1,16.58,0.0,16.58,7.0,9.58
+ORD00746,2025-12-24,C0012,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,In-store,1,31.94,0.15,27.15,13.0,14.15
+ORD00276,2025-12-25,C0106,P002,Mechanical Keyboard,Electronics,Accessories,South,Bengaluru,Marketplace,1,87.31,0.0,87.31,42.0,45.31
+ORD00459,2025-12-25,C0127,P006,Office Chair,Home & Office,Furniture,Central,Bhopal,Marketplace,2,181.81,0.0,363.62,184.0,179.62
+ORD00640,2025-12-25,C0141,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,1,54.12,0.05,51.41,24.0,27.41
+ORD00665,2025-12-25,C0147,P006,Office Chair,Home & Office,Furniture,West,Mumbai,Online,3,173.64,0.0,520.92,276.0,244.92
+ORD00679,2025-12-25,C0017,P012,Monitor Stand,Home & Office,Furniture,North,Delhi,In-store,1,44.25,0.0,44.25,19.0,25.25
+ORD00340,2025-12-26,C0145,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Online,2,54.41,0.05,103.38,48.0,55.38
+ORD00716,2025-12-26,C0004,P010,Travel Backpack,Lifestyle,Bags,West,Mumbai,Online,1,62.09,0.0,62.09,28.0,34.09
+ORD00008,2025-12-27,C0060,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Online,2,93.92,0.0,187.84,84.0,103.84
+ORD00187,2025-12-27,C0019,P004,Bluetooth Speaker,Electronics,Audio,Central,Bhopal,In-store,2,71.87,0.05,136.55,62.0,74.55
+ORD00576,2025-12-27,C0051,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,Marketplace,3,45.33,0.15,115.59,57.0,58.59
+ORD00813,2025-12-27,C0158,P010,Travel Backpack,Lifestyle,Bags,Central,Bhopal,In-store,2,66.97,0.1,120.55,56.0,64.55
+ORD00026,2025-12-29,C0019,P011,Yoga Mat,Lifestyle,Fitness,North,Delhi,Marketplace,1,31.94,0.05,30.34,13.0,17.34
+ORD00423,2025-12-29,C0133,P003,USB-C Hub,Electronics,Accessories,North,Delhi,Marketplace,1,58.98,0.15,50.13,24.0,26.13
+ORD00791,2025-12-29,C0054,P005,Desk Lamp,Home & Office,Lighting,South,Bengaluru,Marketplace,1,32.33,0.0,32.33,16.0,16.33
+ORD00246,2025-12-30,C0052,P012,Monitor Stand,Home & Office,Furniture,South,Bengaluru,Online,3,45.05,0.0,135.15,57.0,78.15
+ORD00372,2025-12-30,C0063,P002,Mechanical Keyboard,Electronics,Accessories,North,Delhi,Marketplace,3,92.12,0.0,276.36,126.0,150.36
+ORD00444,2025-12-31,C0067,P004,Bluetooth Speaker,Electronics,Audio,West,Mumbai,Online,1,64.94,0.05,61.69,31.0,30.69
+ORD00507,2025-12-31,C0118,P012,Monitor Stand,Home & Office,Furniture,West,Mumbai,In-store,1,44.1,0.05,41.89,19.0,22.89

@@ -1,0 +1,4 @@
+~$*.xlsx
+*.pbix
+*.pbit
+.DS_Store
